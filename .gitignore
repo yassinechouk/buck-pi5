@@ -1,0 +1,25 @@
+# LTspice: files generated on every run
+*.raw
+*.log
+*.net
+*.op.raw
+*.fft
+*.plt
+
+# Converted data (regenerate with simulation/scripts/raw2npz.py)
+*.npz
+
+# KiCad: backups and local files
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
