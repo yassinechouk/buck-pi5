@@ -349,7 +349,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30084.pdf"
+			(property "Datasheet" "https://diodes.com/datasheet/download/BAT54WS.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -548,7 +548,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tl431li.pdf"
+			(property "Datasheet" "https://www.ti.com/product/TL431LI/part-details/TL431LIBQDBZR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -740,7 +740,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3202.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3202"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1035,7 +1035,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9062.pdf"
+			(property "Datasheet" "https://www.ti.com/product/TLV9062"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2734,7 +2734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tl431li.pdf"
+		(property "Datasheet" "https://www.ti.com/product/TL431LI/part-details/TL431LIBQDBZR"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3160,7 +3160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9062.pdf"
+		(property "Datasheet" "https://www.ti.com/product/TLV9062"
 			(at 124.46 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3281,7 +3281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9062.pdf"
+		(property "Datasheet" "https://www.ti.com/product/TLV9062"
 			(at 127 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3402,7 +3402,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30084.pdf"
+		(property "Datasheet" "https://diodes.com/datasheet/download/BAT54WS.pdf"
 			(at 160.02 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4068,7 +4068,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9062.pdf"
+		(property "Datasheet" "https://www.ti.com/product/TLV9062"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -4910,7 +4910,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3202"
 			(at 208.28 127 0)
 			(hide yes)
 			(show_name no)
@@ -5353,7 +5353,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3202"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5713,7 +5713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3202"
 			(at 76.2 127 0)
 			(hide yes)
 			(show_name no)

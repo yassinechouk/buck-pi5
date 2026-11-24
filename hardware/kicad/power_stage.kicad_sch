@@ -349,7 +349,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSC059N04LS6-DataSheet-v02_00-EN.pdf"
+			(property "Datasheet" "https://www.farnell.com/datasheets/2792916.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -691,7 +691,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1146.pdf"
+			(property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/polymer-capacitors/lineup/os-con-aluminum-polymer/series/91121/model/91262"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -891,7 +891,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf"
+			(property "Datasheet" "https://industrial.panasonic.com/sa/products/pt/hybrid-aluminum/models/EEHZA1V101P"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1091,7 +1091,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74435583300.pdf"
+			(property "Datasheet" "https://www.we-online.com/en/components/products/WE-HCI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1278,7 +1278,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
+			(property "Datasheet" "https://www.digikey.com.au/en/products/detail/vishay-dale/WSK2512R0100FEA/12142494"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1476,7 +1476,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C83333.html"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1675,7 +1675,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/89340/v10p45.pdf"
+			(property "Datasheet" "https://www.vishay.com/en/product/89340/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3134,7 +3134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/89340/v10p45.pdf"
+		(property "Datasheet" "https://www.vishay.com/en/product/89340/"
 			(at 147.32 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3481,7 +3481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1146.pdf"
+		(property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/polymer-capacitors/lineup/os-con-aluminum-polymer/series/91121/model/91262"
 			(at 193.04 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3584,7 +3584,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/vishay-dale/WSK2512R0100FEA/12142494"
 			(at 111.76 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3855,7 +3855,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf"
+		(property "Datasheet" "https://industrial.panasonic.com/sa/products/pt/hybrid-aluminum/models/EEHZA1V101P"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4039,7 +4039,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf"
+		(property "Datasheet" "https://industrial.panasonic.com/sa/products/pt/hybrid-aluminum/models/EEHZA1V101P"
 			(at 35.56 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4223,7 +4223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74435583300.pdf"
+		(property "Datasheet" "https://www.we-online.com/en/components/products/WE-HCI"
 			(at 175.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4569,7 +4569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1146.pdf"
+		(property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/polymer-capacitors/lineup/os-con-aluminum-polymer/series/91121/model/91262"
 			(at 205.74 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4672,7 +4672,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSC059N04LS6-DataSheet-v02_00-EN.pdf"
+		(property "Datasheet" "https://www.farnell.com/datasheets/2792916.pdf"
 			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4784,7 +4784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C83333.html"
 			(at 243.84 88.9 0)
 			(hide yes)
 			(show_name no)
