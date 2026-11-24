@@ -23,3 +23,9 @@ output/
 
 # Keep: *.kicad_pro, *.kicad_sch, *.kicad_pcb, *.kicad_sym, *.pretty/,
 #       sym-lib-table, fp-lib-table, *.kibot.yaml
+
+# Local plot exports (committed copies live in docs/hardware/)
+plots/
+
+# Local backups made while editing
+backup_*/

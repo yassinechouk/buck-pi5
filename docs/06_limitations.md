@@ -27,6 +27,6 @@ This project is validated **in simulation only**. Here is what separates the mod
 
 ## Next steps
 
-1. KiCad capture with real parts: 40 V logic-level NMOS, 45 V Schottky, SCR, TL431, triangle oscillator, `vcc` regulator (gate-drive sheet done, TPS28225).
-2. Re-simulate the gate drive with a real TPS28225 model, including upper-only operation.
+1. KiCad capture: power stage, gate drive and control are done ([07_hardware_design.md](07_hardware_design.md)). Remaining: input protection, `vcc` regulator, protections (SCR, OVP, current limit), USB-C output.
+2. Re-simulate with the hardware changes: TPS28225 model (upper-only operation), duty clamp D301/R308/R309 and isolation resistor R307, TL431 reference (2.495 V), real triangle oscillator.
 3. PCB layout: smallest possible Vin – M1 – D1 – C2 loop, continuous ground plane, Kelvin-connected shunt rs, analog section kept away from the switch node.

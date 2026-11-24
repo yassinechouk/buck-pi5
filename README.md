@@ -85,6 +85,20 @@ The output rises toward Vin. The OVP latches, then the crowbar shorts the output
 
 Method and conditions for each test: [`docs/05_verification.md`](docs/05_verification.md).
 
+## Hardware (KiCad)
+
+The validated circuit is being captured in KiCad 10 with real, orderable parts. Done so far: power stage, gate driver and control (reference, type III error amplifier, 100 kHz oscillator, PWM comparator). Part choices, loss budget and every difference from the simulation are in [`docs/07_hardware_design.md`](docs/07_hardware_design.md). Full schematic: [`docs/hardware/schematic.pdf`](docs/hardware/schematic.pdf).
+
+| Block | Main parts |
+|---|---|
+| Power stage | Infineon BSC059N04LS6 (40 V, 8.4 mΩ at 4.5 V), Vishay V10P45 Schottky, Würth 33 µH / 15 A, 2 × 470 µF polymer, 10 mΩ Kelvin shunt |
+| Gate drive | TI TPS28225 on the 5 V rail (keeps 2S batteries without a boost stage) |
+| Control | TL431LI reference, TLV9062 op-amp (error amplifier + integrator), TLV3202 comparator (oscillator + PWM), duty clamp at ≈ 93 % |
+
+![Power stage](docs/hardware/sch_power_stage.svg)
+
+![Control](docs/hardware/sch_control.svg)
+
 ## Repository layout
 
 ```
@@ -95,7 +109,9 @@ Method and conditions for each test: [`docs/05_verification.md`](docs/05_verific
 │   ├── 03_control_loop.md       analog PWM, type III compensation, soft-start
 │   ├── 04_protections.md        fuse, reverse polarity, OVP, crowbar, current limit
 │   ├── 05_verification.md       testbenches and results
-│   └── 06_limitations.md        known limitations and next steps
+│   ├── 06_limitations.md        known limitations and next steps
+│   ├── 07_hardware_design.md    KiCad schematic: part choices, calculations, deviations from the model
+│   └── hardware/                schematic PDF and sheet images
 ├── simulation/
 │   ├── ltspice/
 │   │   ├── buck_main.asc        full schematic
@@ -104,7 +120,9 @@ Method and conditions for each test: [`docs/05_verification.md`](docs/05_verific
 │       ├── raw2npz.py           LTspice .raw → .npz
 │       └── plots.py             generates the figures in images/
 ├── images/                      README figures
-└── hardware/kicad/              schematic + PCB (coming next)
+└── hardware/
+    ├── kicad/                   KiCad 10 project (root, power_stage, gate_drive, control sheets)
+    └── bom/                     bill of materials (CSV)
 ```
 
 ## Reproducing the results
@@ -129,8 +147,9 @@ Details and next steps: [`docs/06_limitations.md`](docs/06_limitations.md).
 
 ## Roadmap
 
-- [x] KiCad project and gate-drive sheet (TPS28225 on the 5 V rail)
-- [ ] KiCad schematic for the other blocks with real parts (power stage, SCR, TL431 for vref, triangle oscillator, regulator for vcc)
+- [x] KiCad schematic: power stage, gate drive (TPS28225 on the 5 V rail), control (reference, type III, oscillator, PWM)
+- [ ] KiCad schematic: input protection, 5 V bias supply, protections (OVP, crowbar, current limit), USB-C output
+- [ ] Re-simulate with the real driver, the duty clamp and the real oscillator
 - [ ] PCB layout (short power loop, ground plane, Kelvin-connected shunt)
 
 ## License

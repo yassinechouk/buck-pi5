@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.1"
+      "sch_revision": "0.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -431,6 +431,10 @@
     [
       "eab27584-93c3-4a34-bfb2-764c80bead50",
       "power_stage"
+    ],
+    [
+      "3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3",
+      "control"
     ]
   ],
   "text_variables": {},

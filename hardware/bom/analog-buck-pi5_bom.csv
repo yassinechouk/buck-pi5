@@ -1,0 +1,41 @@
+Item,Qty,References,Value,Footprint,Manufacturer,MPN,Notes
+1,2,C101 C102,100u 35V,CP_Elec_8x10,Panasonic,EEH-ZA1V101P,"100 uF 35 V hybrid polymer, ESR 27 mOhm, 2.3 A rms at 100 kHz, 8x10.2 mm"
+2,3,C103 C104 C105,4.7u 50V,C_1210_3225Metric,,,"X7R 1210, e.g. GRM32ER71H475KA88L"
+3,1,C106,100n 50V,C_0603_1608Metric,,,"X7R 0603, closest to Q101 drain"
+4,1,C107,1n 100V,C_0805_2012Metric,,,"RC snubber, C0G 100 V"
+5,2,C108 C109,470u 16V,CP_Elec_10x12.6,Panasonic,16SVPE470M,"470 uF 16 V OS-CON polymer, ESR 10 mOhm, 6.1 A rms, 10x12.6 mm"
+6,2,C110 C111,22u 16V,C_1210_3225Metric,,,"X7R 1210, close to the output connector"
+7,1,C201,220n,C_0603_1608Metric,,,"Bootstrap capacitor, X7R 16 V"
+8,1,C202,1u,C_0603_1608Metric,,,"VDD decoupling, X7R 16 V, next to pin 6"
+9,1,C301,22n,C_0603_1608Metric,,,"Soft-start, X7R"
+10,1,C302,1.8n C0G,C_0603_1608Metric,,,"Type III, C0G"
+11,1,C303,22p C0G,C_0603_1608Metric,,,"Type III, C0G"
+12,1,C304,1n C0G,C_0603_1608Metric,,,"Type III, C0G"
+13,1,C305,1n C0G,C_0603_1608Metric,,,"Oscillator integrator, C0G"
+14,2,C306 C307,100n,C_0603_1608Metric,,,"Decoupling, next to pin 8"
+15,1,D101,V10P45,TO-277A,Vishay,V10P45-M3/86A,"45 V 10 A Trench MOS Schottky rectifier, VF 0.34 V typ at 5 A, SMPC (TO-277A); pins 1,2 anode, tab 3 cathode"
+16,1,D102,SMBJ5.0A,D_SMB,Littelfuse,SMBJ5.0A,"600 W unidirectional TVS, VRWM 5 V, VBR 6.4 V min, SMB"
+17,1,D301,BAT54WS,D_SOD-323,Diodes Inc.,BAT54WS-7-F,"30 V 200 mA small-signal Schottky, SOD-323 (pad 1 cathode)"
+18,1,L101,33uH,L_Wuerth_HCI-2212,Wurth Elektronik,74435583300,"Wurth WE-HCI 2212 33 uH shielded power inductor, ISAT 15 A, IR 11.5 A, RDC 13.2 mOhm"
+19,1,Q101,BSC059N04LS6,TDSON-8-1,Infineon,BSC059N04LS6ATMA1,"40 V N-MOSFET OptiMOS 6, RDS(on) 8.4 mOhm max at VGS=4.5 V, QG(0-4.5V) 4.6 nC, TDSON-8 FL (SuperSO8)"
+20,1,R101,10k,R_0603_1608Metric,,,Gate-source pull-down: keeps Q101 off while the driver is unpowered; 1 % thick film
+21,1,R307,10k,R_0603_1608Metric,,,Isolates the op-amp output from the duty clamp and the protection pull-downs; 1 % thick film
+22,1,R311,10k,R_0603_1608Metric,,,Oscillator hysteresis (with R310); 1 % thick film
+23,1,R102,4.7,R_1206_3216Metric,,,"RC snubber, 1206 (68 mW at 26 V)"
+24,1,R103,10m,R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,Vishay Dale,WSK2512R0100FEA,"10 mOhm 1 % 1 W 4-terminal (Kelvin) metal strip shunt, 2512; I1/I2 force, E1/E2 sense"
+25,1,R201,100k,R_0603_1608Metric,,,EN/PG pull-up (datasheet: >= 20k); 1 % thick film
+26,1,R302,100k,R_0603_1608Metric,,,Soft-start (2.2 ms with C301); 1 % thick film
+27,1,R202,4.7,R_0603_1608Metric,,,"Gate resistor, tune on SW ringing; 1 % thick film"
+28,1,R301,1k,R_0603_1608Metric,,,TL431 bias: 2.5 mA (min 1 mA); 1 % thick film
+29,1,R303,107k 0.1%,R_0603_1608Metric,,,Setpoint: Vout = Vref x (1 + R303/R304) = 5.16 V; 0.1 % thin film
+30,1,R304,100k 0.1%,R_0603_1608Metric,,,"Setpoint divider, bottom; 0.1 % thin film"
+31,1,R305,120k,R_0603_1608Metric,,,Type III: zero 1 with C302; 1 % thick film
+32,1,R306,3.3k,R_0603_1608Metric,,,Type III: zero 2 / pole 1 with C304; 1 % thick film
+33,1,R309,3.3k,R_0603_1608Metric,,,"Duty clamp divider, bottom; 1 % thick film"
+34,1,R308,1.5k,R_0603_1608Metric,,,"Duty clamp divider, top; 1 % thick film"
+35,1,R310,6.04k,R_0603_1608Metric,,,Oscillator hysteresis (thresholds 1 V / 4 V); 1 % thick film
+36,1,R312,4.12k,R_0603_1608Metric,,,Oscillator integrator (101 kHz with C305); 1 % thick film
+37,1,U201,TPS28225D,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TPS28225DR,"High-frequency 4 A sink synchronous MOSFET driver, internal bootstrap diode, VDD 4.5-8 V, SOIC-8"
+38,1,U301,TLV9062,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV9062IDR,"Dual 10 MHz 6.5 V/us RRIO CMOS op-amp, 1.8-5.5 V, SOIC-8"
+39,1,U302,TLV3202,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV3202AIDR,"Dual 40 ns push-pull comparator, RRI, 2.7-5.5 V, SOIC-8"
+40,1,U303,TL431LIB,SOT-23,Texas Instruments,TL431LIBQDBZR,"2.495 V 0.5 % adjustable shunt reference, SOT-23 (DBZ, pin layout K-R-A)"
