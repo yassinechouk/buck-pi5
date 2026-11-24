@@ -44,15 +44,17 @@ It supplies M1's pulsed current. The input RMS current peaks near D = 0.5: I_rms
 
 | Part | Constraint | Target |
 |---|---|---|
-| M1 (NMOS) | V_DS ≥ 26 V + spikes → **≥ 40 V**, peak I_D ≈ 6 A, low R_DS(on) | 40–60 V logic-level or standard MOSFET, driven by the IR2104 |
+| M1 (NMOS) | V_DS ≥ 26 V + spikes → **≥ 40 V**, peak I_D ≈ 6 A, low R_DS(on) | 40 V **logic-level** MOSFET with R_DS(on) specified at V_GS = 4.5 V (the driver runs from the 5 V rail) |
 | D1 (Schottky) | V_R ≥ **40 V**, average current ≈ 4 A (at 25 V: I·(1−D)) | 45 V / 5 A Schottky or larger |
 | D4 (output TVS) | Clamps above 6.8 V | 5 V unidirectional TVS |
 
 ## Gate drive
 
-In simulation, the gate is driven by an **ideal behavioral source B1**: 0 or 5 V depending on the `vc` / `tri` comparison. This is the main idealization of the project (see [06_limitations.md](06_limitations.md)). For a real build, the choice is an **IR2104 bootstrap driver**:
-- VCC supply 10–20 V, UVLO 8.9 V typical (9.8 V max);
-- only the HO output is used, LO is left unconnected;
-- bootstrap capacitor ≈ 470 nF and a fast diode rated > 40 V;
-- gate resistor ≈ 10 Ω;
-- SD pin used to shut the drive down from the protections.
+In simulation, the gate is driven by an **ideal behavioral source B1**: 0 or 5 V depending on the `vc` / `tri` comparison. This is the main idealization of the project (see [06_limitations.md](06_limitations.md)). For a real build, the choice is a **TPS28225 bootstrap driver** (TI, SOIC-8), supplied from the same **5 V rail** as the control circuitry (`vcc`):
+- VDD 4.5–8 V, UVLO 3.5 V typical: no step-up supply is needed, so 2S batteries stay supported (the IR2104 considered first needs 10–20 V);
+- internal bootstrap diode; bootstrap capacitor 220 nF between BOOT and PHASE;
+- only UGATE is used, LGATE is left unconnected (asynchronous buck). The datasheet describes the device for complementary MOSFET pairs, so upper-only operation still has to be confirmed in simulation;
+- gate resistor 4.7 Ω, to be tuned on switch-node ringing;
+- EN/PG pulled up to 5 V (100 kΩ); the protections can pull it low to force the gate off;
+- the gate only sees ≈ 5 V, so M1 must be logic-level;
+- voltage margin is tight: the recommended power-stage input is 32 V − VDD (≈ 27 V with VDD = 5 V) against Vin max = 26 V, so the power loop must be short and switch-node spikes kept low (gate resistor, snubber if needed).

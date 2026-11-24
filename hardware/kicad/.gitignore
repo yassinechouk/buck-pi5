@@ -1,0 +1,25 @@
+# KiCad: generated or per-user files that should not be committed
+
+# Backups, autosaves, lock files
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+~*.lck
+*.lck
+
+# Per-user state and caches
+*.kicad_prl
+fp-info-cache
+*-cache.lib
+*-cache.dcm
+*.kicad_sch.lck
+
+# Generated outputs (rebuilt by KiBot / CI)
+fabrication/
+output/
+*.zip
+
+# Keep: *.kicad_pro, *.kicad_sch, *.kicad_pcb, *.kicad_sym, *.pretty/,
+#       sym-lib-table, fp-lib-table, *.kibot.yaml

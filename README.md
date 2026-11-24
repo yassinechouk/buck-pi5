@@ -121,7 +121,7 @@ The models come from the standard LTspice library (`UniversalOpAmp2`, Toshiba `T
 ## Known limitations
 
 The circuit is validated **in simulation only**. The main idealizations:
-- ideal gate drive (behavioral source B1): a real build needs a bootstrap driver (IR2104 planned);
+- ideal gate drive (behavioral source B1): a real build needs a bootstrap driver (TPS28225 on the 5 V rail, see the KiCad gate-drive sheet);
 - ideal `vcc`, `vref` and triangle sources;
 - no UVLO (a deliberate choice: the priority is protecting the Pi 5, not the battery).
 
@@ -129,7 +129,8 @@ Details and next steps: [`docs/06_limitations.md`](docs/06_limitations.md).
 
 ## Roadmap
 
-- [ ] KiCad schematic with real parts (IR2104, SCR, TL431 for vref, triangle oscillator, regulator for vcc)
+- [x] KiCad project and gate-drive sheet (TPS28225 on the 5 V rail)
+- [ ] KiCad schematic for the other blocks with real parts (power stage, SCR, TL431 for vref, triangle oscillator, regulator for vcc)
 - [ ] PCB layout (short power loop, ground plane, Kelvin-connected shunt)
 
 ## License

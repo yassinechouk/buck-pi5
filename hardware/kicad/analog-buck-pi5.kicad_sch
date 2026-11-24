@@ -1,0 +1,139 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0e460384-3a92-48be-8fd9-fa1fa6b98f9e")
+	(paper "A4")
+	(title_block
+		(rev "0.1")
+	)
+	(lib_symbols)
+	(sheet
+		(at 201.93 53.34)
+		(size 46.99 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eab27584-93c3-4a34-bfb2-764c80bead50")
+		(property "Sheetname" "power_stage"
+			(at 201.93 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_stage.kicad_sch"
+			(at 201.93 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "analog-buck-pi5"
+				(path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 25.4)
+		(size 166.37 105.41)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f8365d29-c1f1-47a7-b2ae-9e518d3b556a")
+		(property "Sheetname" "gate_drive"
+			(at 27.94 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gate_drive.kicad_sch"
+			(at 27.94 131.3946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GATE" output
+			(at 50.8 25.4 90)
+			(uuid "33e30171-399e-4f00-b751-2152a35c030f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM" input
+			(at 27.94 50.8 180)
+			(uuid "357cd1cf-b43e-46c1-92d9-e7de3e3c290a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW" bidirectional
+			(at 60.96 25.4 90)
+			(uuid "a920b9c3-a835-488b-b6ba-39926036ef72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "analog-buck-pi5"
+				(path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

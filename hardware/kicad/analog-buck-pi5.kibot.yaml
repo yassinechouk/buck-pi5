@@ -1,0 +1,69 @@
+# KiBot configuration for analog-buck-pi5
+#
+# STATUS: template, not yet run. It could not be tested because no KiCad
+# project exists yet. First run, once the .kicad_sch / .kicad_pcb exist:
+#   1. kibot -c hardware/kicad/analog-buck-pi5.kibot.yaml --list
+#      (checks that the file parses and lists the outputs)
+#   2. kibot -c hardware/kicad/analog-buck-pi5.kibot.yaml -s all
+#      (runs everything except the fabrication outputs, to test ERC/DRC first)
+# Fix any option name the installed KiBot version rejects: option names
+# change between KiBot releases. Reference: https://kibot.readthedocs.io
+
+kibot:
+  version: 1
+
+preflight:
+  # Fail the run if the schematic or board has violations.
+  erc: true
+  drc: true
+  # Refill copper zones so the ground plane is current before DRC/plots.
+  fill_zones: true
+
+outputs:
+  # ---- Documentation -------------------------------------------------------
+  - name: schematic_pdf
+    comment: "Schematic as PDF (all sheets)"
+    type: pdf_sch_print
+    dir: docs/hardware
+
+  - name: bom_csv
+    comment: "Bill of materials (CSV)"
+    type: bom
+    dir: docs/hardware
+    options:
+      format: CSV
+
+  - name: bom_interactive
+    comment: "Interactive HTML BOM, useful when hand-assembling"
+    type: ibom
+    dir: docs/hardware
+
+  - name: board_render
+    comment: "2D board image for the README"
+    type: pcbdraw
+    dir: docs/hardware
+    options:
+      format: png
+
+  # ---- Fabrication ---------------------------------------------------------
+  - name: gerbers
+    comment: "Gerber files (copper + technical layers)"
+    type: gerber
+    dir: fabrication/gerbers
+    layers:
+      - copper
+      - technical
+
+  - name: drill
+    comment: "Excellon drill files"
+    type: excellon
+    dir: fabrication/gerbers
+
+  - name: placement
+    comment: "Pick-and-place file (only needed if the fab assembles)"
+    type: position
+    dir: fabrication
+    options:
+      format: CSV
+      units: millimeters
+      only_smd: true

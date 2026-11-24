@@ -6,7 +6,7 @@ This project is validated **in simulation only**. Here is what separates the mod
 
 | Element | In simulation | In reality |
 |---|---|---|
-| Gate drive | Ideal source B1, near-instant edges | IR2104 bootstrap driver: rise time, UVLO, bootstrap capacitor |
+| Gate drive | Ideal source B1, near-instant edges | TPS28225 bootstrap driver on the 5 V rail: rise time, bootstrap capacitor, upper-only operation |
 | `vcc` (5 V) | Ideal source | Must be generated on the board from Vin (regulator) |
 | `vref`, `vref1` (2.5 V) | Ideal sources | Precision reference (e.g. TL431): its drift shows up directly on Vout |
 | 1–4 V triangle | Ideal PULSE source | Analog oscillator (e.g. comparator-based), with amplitude and frequency drift |
@@ -17,7 +17,7 @@ This project is validated **in simulation only**. Here is what separates the mod
 ## Minimum input voltage
 
 - The **model** works from **7 V** (discharged 2S LiPo): below that, the duty cycle saturates and the load transient is no longer handled.
-- With an **IR2104** supplied from Vin, the driver UVLO (8.9 V typical, 9.8 V max) raises the real minimum to **≈ 10.5 V**, i.e. a 3S battery at least. Keeping 2S support would require powering the driver from a small boost converter.
+- The real driver (**TPS28225**) runs from the 5 V `vcc` rail (UVLO 3.5 V typical), so it does not raise the minimum input voltage. The limit becomes the dropout of the Vin → 5 V regulator (part still to be chosen), which must stay below 2 V to keep 2S support. An IR2104 was considered first: its 8.9 V UVLO would have raised the minimum to ≈ 10.5 V (3S at least).
 
 ## Deliberate choices
 
@@ -27,6 +27,6 @@ This project is validated **in simulation only**. Here is what separates the mod
 
 ## Next steps
 
-1. KiCad capture with real parts: IR2104, 40–60 V NMOS, 45 V Schottky, SCR, TL431, triangle oscillator, `vcc` regulator.
-2. Re-simulate the gate drive with Infineon's IR2104 SPICE model.
+1. KiCad capture with real parts: 40 V logic-level NMOS, 45 V Schottky, SCR, TL431, triangle oscillator, `vcc` regulator (gate-drive sheet done, TPS28225).
+2. Re-simulate the gate drive with a real TPS28225 model, including upper-only operation.
 3. PCB layout: smallest possible Vin – M1 – D1 – C2 loop, continuous ground plane, Kelvin-connected shunt rs, analog section kept away from the switch node.
