@@ -10,6 +10,10 @@ This chapter explains how the board was laid out and why. The board file is
 
 *Renders made from the Gerber layers (matte black mask, ENIG). Component bodies are not drawn.*
 
+![3D view (KiCad 10)](../images/pcb_3d.png)
+
+*KiCad 10 3D viewer. The XT60 has no 3D model in the KiCad library, so only its pads show.*
+
 ## Board summary
 
 | Item | Value |
@@ -21,7 +25,7 @@ This chapter explains how the board was laid out and why. The board file is
 | Parts | 103 footprints, all on the top side (single-sided assembly) |
 | Copper | 398 track segments (652 mm on top, 193 mm on bottom), 190 vias, 14 zones |
 | Rules | 0.2 mm clearance, 0.25 mm minimum signal track, 0.6 / 0.3 mm vias (0.8 / 0.4 mm in the pours) |
-| Checks | DRC: 0 unconnected items, 0 clearance errors. Remaining warnings are silkscreen lines of library footprints (the XT60 outline crosses the board edge by design). |
+| Checks | KiCad 10: ERC 0 / 0, DRC 0 errors, 0 unconnected items, 0 schematic-parity issues. 3 silkscreen warnings remain (see *Checks*). |
 
 The board is larger than the Raspberry Pi 5 (85 × 56 mm) on purpose. At the Pi's
 size, the parts filled about 70 % of the area (the 22 × 22 mm inductor, two 10 mm
@@ -135,18 +139,41 @@ replace step 3 at any time: the hand-placed copper (pours, planes, fan-outs) is 
 | Check | Result | Tool |
 |---|---|---|
 | ERC | 0 errors, 0 warnings | KiCad 10 |
-| DRC: connectivity | 0 unconnected items | KiCad 7 engine (pcbnew Python API) |
-| DRC: clearance, edge, holes, courtyards | 0 errors | same |
-| DRC: silkscreen | 3 warnings: footprint outlines (XT60 over the edge, D402/C102 outline overlap) | same |
+| Schematic parity (*Update PCB from Schematic*) | 0 issues | KiCad 10 |
+| DRC: connectivity | 0 unconnected items | KiCad 10 |
+| DRC: clearance, edge, holes, courtyards | 0 errors | KiCad 10 |
+| DRC: silkscreen | 3 warnings: the two XT60 outline lines cross the board edge (by design, the connector overhangs), and the D402 / C102 outlines overlap | KiCad 10 |
+| 3D viewer | no body collisions; USB-C mouth flush with the right edge | KiCad 10 |
 
-**To do in KiCad 10 before ordering:**
-1. Open the board and run *Tools → Update PCB from Schematic*. KiCad 10 may rename unnamed nets (for example `Net-(D401-Pad1)` → `Net-(D401-A)`). That changes no connection.
-2. Fill the zones (`B`), run DRC, open the 3D viewer, then regenerate the Gerbers, drill files and position file from KiCad 10. The files in `hardware/fab/` come from the KiCad 7 command-line tool.
-3. Check each footprint against its datasheet land pattern: TDSON-8 FL (Q101), WSK2512 thickness option (R103), D²PAK pinout of the SCR (1 = K, tab = A, 3 = G), XT60PW-M and the USB-C board-edge position.
+The board was opened in KiCad 10 and checked in this order: ERC, *Update PCB from
+Schematic* (F8), *Update Footprints from Library* (the footprints had been placed from
+the KiCad 7 library; the KiCad 10 versions replace them), F8 again to restore the MPN
+fields, zone fill (`B`), DRC, 3D viewer. The Gerbers, drill files, position file and
+the schematic PDF/SVGs in this repository were then plotted from KiCad 10.
+
+One real error was found this way: the KiCad 10 USB-C footprint names its four shield
+pads `SH`, while the symbol pin was still `S1`. The parity check reported the shield as
+unconnected, so the receptacle shell would have floated. The symbol pin is now `SH` and
+the shield is on GND.
+
+### Footprints checked against the datasheets
+
+| Part | What was checked | Source | Result |
+|---|---|---|---|
+| U303, U603 TL431LIBQDBZR | SOT-23 (DBZ) pin order | TI datasheet SLVSDQ6A, *Pin Functions*: CATHODE 1, REF 2, ANODE 3 (the TL432LI uses REF 1, CATHODE 2) | matches the symbol (1 K, 2 REF, 3 A) |
+| R103 WSK2512 10 mΩ | body thickness option | Vishay WSK2512 dimensions: T = 1.19 mm for 0.005–0.2 Ω | footprint `R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm` is the right one |
+| J401 XT60PW-M | pin 1 polarity | Amass part drawing: pin 1 = +, pin 2 = − | matches (pad 1 is the `+` net, pad 2 is VIN_RTN) |
+| Q603 TN2010H-6G | D²PAK lead order | ST datasheet DocID030740: tab = A; leads K and G. ST draws the same K-A-G order as its TO-220AB SCRs, with the middle lead cut | board: pad 1 = GND (K), tab = VOUT (A), pad 3 = gate. The datasheet has no pin-number table: **compare with the page 1 drawing before ordering** |
+| Q101 BSC059N04LS6 | TDSON-8 FL pin order | Infineon datasheet Rev 2.0: S 1–3, G 4, D 5–8 + pad | pin order matches. The part is the *FL* (enlarged source) variant and the board uses KiCad's `TDSON-8-1`: compare the source pads with Infineon's FL footprint drawing before ordering |
+| U501 TPS7B6950 | SOT-223 (DCY) pins | TI datasheet: IN 1, GND 2 + tab, OUT 3 | matches (board: pad 1 = VIN, 2 + tab = GND, 3 = +5V) |
+
+Not yet compared with a drawing: the V10P45 TO-277A pads (A 1–2, K 3) and the
+small-signal SOT-23 parts (BZX84, BAT54C, MMBT3904, 2N7002), which use the common JEDEC
+pin orders of the KiCad library.
 
 ## Fabrication notes
 
 - 4 layers, 1.6 mm FR-4, outer copper 1 oz, ENIG finish (fine-pitch USB-C pads), matte black mask, white silkscreen.
 - Minimum track and space: 0.15 mm (design uses 0.2 / 0.25 mm). Minimum drill: 0.3 mm.
 - Vias may be tented. No impedance control.
-- Parts: top side only. The pick-and-place file is `hardware/fab/analog-buck-pi5_cpl.csv`; the BOM is `hardware/bom/analog-buck-pi5_bom.csv`.
+- Parts: top side only. The pick-and-place file is `hardware/fab/analog-buck-pi5_cpl.csv` (KiCad 10 position file, absolute coordinates in mm); the BOM is `hardware/bom/analog-buck-pi5_bom.csv`.

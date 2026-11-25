@@ -19,6 +19,6 @@ KiCad 10 project for the converter. Open `analog-buck-pi5.kicad_pro`.
 
 Reference designators are numbered per sheet: 1xx power stage, 2xx gate drive, 3xx control, 4xx input protection, 5xx bias supply, 6xx protection, 7xx output.
 
-Status: ERC 0 errors / 0 warnings (KiCad 10). DRC 0 unconnected / 0 clearance errors (KiCad 7 engine). The board file was written by the KiCad 7 Python API; KiCad 10 opens it and converts it on the first save.
+Status (KiCad 10): ERC 0 errors / 0 warnings; *Update PCB from Schematic* 0 parity issues; DRC 0 errors, 0 unconnected, 3 silkscreen warnings. The board was generated with the KiCad 7 Python API, then updated to the KiCad 10 footprint library and saved by KiCad 10.
 
 Design notes: [`../../docs/07_hardware_design.md`](../../docs/07_hardware_design.md) (schematic) and [`../../docs/08_pcb_design.md`](../../docs/08_pcb_design.md) (PCB). BOM: [`../bom/analog-buck-pi5_bom.csv`](../bom/analog-buck-pi5_bom.csv). Fabrication files: [`../fab/`](../fab/).

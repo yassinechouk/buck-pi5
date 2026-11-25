@@ -16,10 +16,9 @@ hardware/
 
 ## Ordering a prototype
 
-1. Open the project in KiCad 10, run *Update PCB from Schematic*, fill the zones (`B`) and run DRC.
-2. Regenerate the Gerbers, drill files and position file from KiCad 10 (`File → Fabrication Outputs`). The files in `fab/` come from the KiCad 7 command-line tool.
-3. Order: 4 layers, 1.6 mm, 1 oz outer copper, ENIG, any mask colour. Minimum track/space 0.15 mm, minimum drill 0.3 mm.
-4. Parts are on the top side only. Check the footprints listed in `../docs/08_pcb_design.md` against their datasheets first.
+1. The files in `fab/` are plotted from KiCad 10 after ERC (0/0), *Update PCB from Schematic* (0 parity issues), zone fill and DRC (0 errors, 0 unconnected). If you change the board, regenerate them with `File → Fabrication Outputs`.
+2. Order: 4 layers, 1.6 mm, 1 oz outer copper, ENIG, any mask colour. Minimum track/space 0.15 mm, minimum drill 0.3 mm. Upload `fab/analog-buck-pi5_gerbers.zip`.
+3. Parts are on the top side only. Before ordering, compare the SCR (Q603) D²PAK drawing and the parts still marked "not yet compared" in `../docs/08_pcb_design.md` with their datasheets.
 
 ## Bring-up order
 
