@@ -158,18 +158,37 @@ the shield is on GND.
 
 ### Footprints checked against the datasheets
 
+Pin order was checked for every three-terminal discrete part, against the
+datasheet of the manufacturer named in the BOM where it could be read (otherwise
+against a second manufacturer of the same JEDEC part, noted below). Land patterns were
+compared where the datasheet gives its numbers as text.
+
 | Part | What was checked | Source | Result |
 |---|---|---|---|
-| U303, U603 TL431LIBQDBZR | SOT-23 (DBZ) pin order | TI datasheet SLVSDQ6A, *Pin Functions*: CATHODE 1, REF 2, ANODE 3 (the TL432LI uses REF 1, CATHODE 2) | matches the symbol (1 K, 2 REF, 3 A) |
-| R103 WSK2512 10 mΩ | body thickness option | Vishay WSK2512 dimensions: T = 1.19 mm for 0.005–0.2 Ω | footprint `R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm` is the right one |
+| U303, U603 TL431LIBQDBZR | SOT-23 (DBZ) pin order | TI SLVSDQ6A, *Pin Functions*: CATHODE 1, REF 2, ANODE 3 (the TL432LI swaps 1 and 2) | matches (1 K, 2 REF, 3 A) |
+| Q603 TN2010H-6G | D²PAK lead order | ST DocID030740, page 1 drawing: in the top view the left lead is labelled K, the right lead G, the tab A (label positions read from the PDF) | matches: pad 1 = GND (K), tab = VOUT (A), pad 3 = gate |
+| Q101 BSC059N04LS6 | TDSON-8 FL pin order | Infineon datasheet Rev 2.0: S 1–3, G 4, D 5–8 + pad | matches |
+| D101 V10P45 | TO-277A pins and land pattern | Vishay: K = large pad, anodes 1 and 2. Mounting pad layout 6.80 mm overall, K pad 4.80 × 4.72 mm min, anode pads 1.40 × 1.27 mm min | KiCad `TO-277A` uses exactly these numbers; pads 1–2 = GND (A), 3 = SW (K) |
+| Q401 DMP4015SK3 | TO-252 pins | Diodes datasheet, top view: G and S leads, drain on the tab | matches the KiCad `TO-252-2` order (1 G, tab D, 3 S): G = gate net, D = fuse side, S = VIN |
+| U501 TPS7B6950 | SOT-223 (DCY) pins | TI datasheet: IN 1, GND 2 + tab, OUT 3 | matches (pad 1 = VIN, 2 + tab = GND, 3 = +5V) |
+| Q601, Q604 2N7002LT1G | SOT-23 pins | onsemi 2N7002L, style 21: 1 G, 2 S, 3 D | matches |
+| Q602 MMBT3904LT1G | SOT-23 pins | onsemi MMBT3904LT1, style 6: 1 B, 2 E, 3 C | matches (C on VOUT, E to R609) |
+| D401 BZX84C12-7-F | SOT-23 pins | Diodes' drawing is an image; onsemi BZX84C (style 8) and Nexperia BZX84: 1 A, 2 NC, 3 K | matches (K on VIN, A on the gate of Q401) |
+| D604 BAT54C-7-F | SOT-23 pins | Diodes / Vishay: dual Schottky, common cathode on pin 3 | matches (anodes on OVP and OC, cathode to the LED) |
+| R103 WSK2512 10 mΩ | body thickness option | Vishay WSK2512: T = 1.19 mm for 0.005–0.2 Ω | `…_T1.19mm` footprint is the right one |
 | J401 XT60PW-M | pin 1 polarity | Amass part drawing: pin 1 = +, pin 2 = − | matches (pad 1 is the `+` net, pad 2 is VIN_RTN) |
-| Q603 TN2010H-6G | D²PAK lead order | ST datasheet DocID030740: tab = A; leads K and G. ST draws the same K-A-G order as its TO-220AB SCRs, with the middle lead cut | board: pad 1 = GND (K), tab = VOUT (A), pad 3 = gate. The datasheet has no pin-number table: **compare with the page 1 drawing before ordering** |
-| Q101 BSC059N04LS6 | TDSON-8 FL pin order | Infineon datasheet Rev 2.0: S 1–3, G 4, D 5–8 + pad | pin order matches. The part is the *FL* (enlarged source) variant and the board uses KiCad's `TDSON-8-1`: compare the source pads with Infineon's FL footprint drawing before ordering |
-| U501 TPS7B6950 | SOT-223 (DCY) pins | TI datasheet: IN 1, GND 2 + tab, OUT 3 | matches (board: pad 1 = VIN, 2 + tab = GND, 3 = +5V) |
 
-Not yet compared with a drawing: the V10P45 TO-277A pads (A 1–2, K 3) and the
-small-signal SOT-23 parts (BZX84, BAT54C, MMBT3904, 2N7002), which use the common JEDEC
-pin orders of the KiCad library.
+Two land patterns could **not** be compared number by number, because both datasheets
+draw their footprint dimensions as vector graphics with no text to extract:
+
+- **Q101, TDSON-8 FL.** The board uses KiCad's `TDSON-8-1`, drawn after Infineon's
+  PG-TDSON-8-1 (SuperSO8, 5.15 × 5.9 mm, 1.27 mm pitch). The BSC059N04LS6 is the same
+  5 × 6 mm SuperSO8 body with the same pinout. Compare the source pads with the
+  datasheet's *Outline Board pads (TDSON-8FL)* figure (page 10) before ordering.
+- **Q603, D²PAK.** The board uses KiCad's `TO-263-2` (JEDEC TO-263AB): 5.08 mm lead
+  pitch, 1.1 × 4.6 mm lead pads, 9.4 × 10.8 mm tab. The lead pitch matches the
+  datasheet outline (e = 2.54 mm per lead position). Compare the pad sizes with
+  *Figure 14, D²PAK recommended footprint* before ordering.
 
 ## Fabrication notes
 
