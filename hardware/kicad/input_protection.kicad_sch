@@ -1,0 +1,603 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "a7d2c9e4-1f3b-4c8a-9e5d-6b2f8a1c3d70") (paper "A4") (title_block (title "Input protection: fuse, reverse polarity, TVS") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(lib_symbols
+(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "pi5_buck:XT60PW-M" (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at -2.54 6.35 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "XT60PW-M" (at -2.54 -7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C2913282.html" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "AMASS XT60PW male, right-angle PCB mount, 30 A continuous; battery input (2S-6S LiPo)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "XT60PW-M" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "AMASS" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "xt60 battery connector power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "AMASS*XT60*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "XT60PW-M_0_1" (rectangle (start -2.54 -5.08) (end 2.54 5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "XT60PW-M_1_1"  (pin passive line (at 5.08 2.54 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 -2.54 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:Fuse_0453010" (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "F" (at -2.54 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10A" (at -2.54 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/453" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "10 A very fast-acting NANO2 SMD fuse, 125 V AC/DC, 5.6 mOhm, melting I2t 26 A2s" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "0453010.MR" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Littelfuse" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "fuse" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "Fuse*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Fuse_0453010_0_1" (rectangle (start -2.54 -0.762) (end 2.54 0.762) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -2.54 0) (xy 2.54 0)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Fuse_0453010_1_1"  (pin passive line (at -3.81 0 0) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:DMP4015SK3" (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "Q" (at 3.81 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "DMP4015SK3" (at 3.81 -5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP4015SK3.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "-40 V P-MOSFET, RDS(on) 11 mOhm at VGS=-10 V / 15 mOhm at -4.5 V, VGS max +/-25 V, TO-252 (DPAK)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "DMP4015SK3-13" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Diodes Inc." (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "pmos mosfet reverse polarity" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "TO?252*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "DMP4015SK3_0_1" (polyline (pts (xy -1.905 0.762) (xy 1.905 0.762)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 0.762) (xy 0 -2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.778 1.524) (xy -0.762 1.524)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 1.524) (xy 0.508 1.524)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0.762 1.524) (xy 1.778 1.524)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -2.54 2.54) (xy -1.27 2.54) (xy -1.27 1.524)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 2.54 2.54) (xy 1.27 2.54) (xy 1.27 1.524)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 1.524) (xy 0 2.54) (xy 1.27 2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy -0.508 1.778) (xy 0.508 1.778) (xy 0 2.54)) (stroke (width 0.254) (type default)) (fill (type outline)))) (symbol "DMP4015SK3_1_1"  (pin passive line (at -5.08 2.54 0) (length 2.54) (name "D" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 2.54 180) (length 2.54) (name "S" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -5.08 90) (length 2.54) (name "G" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:BZX84C12" (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "D" (at 2.54 1.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "BZX84C12" (at 2.54 -1.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.diodes.com/assets/Datasheets/BZX84C2V4-BZX84C51.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "12 V 250 mW zener, SOT-23 (1 A, 2 NC, 3 K)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "BZX84C12-7-F" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Diodes Inc." (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "zener diode" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "SOT?23*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "BZX84C12_0_1" (polyline (pts (xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.905 0.635) (xy -1.27 1.27) (xy 1.27 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 1.27) (xy 0 2.54)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "BZX84C12_1_1"  (pin passive line (at 0 3.81 270) (length 1.27) (name "K" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:SMBJ28A" (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "D" (at 2.54 1.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SMBJ28A" (at 2.54 -1.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Diode_SMD:D_SMB" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.littelfuse.com/products/tvs-diodes/surface-mount/smbj" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "600 W unidirectional TVS, VRWM 28 V, VBR 31.1 V min, SMB" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "SMBJ28A" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Littelfuse" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "tvs transient suppressor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "D*SMB*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "SMBJ28A_0_1" (polyline (pts (xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.905 0.635) (xy -1.27 1.27) (xy 1.27 1.27) (xy 1.905 1.905)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 1.27) (xy 0 2.54)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "SMBJ28A_1_1"  (pin passive line (at 0 3.81 270) (length 1.27) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:TestPoint" (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "TP" (at 1.524 1.524 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TestPoint" (at 1.524 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Test point, 1.5 mm SMD pad" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "test point" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "TestPoint*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "TestPoint_0_1" (circle (center 0 0) (radius 0.762) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "TestPoint_1_1"  (pin passive line (at 0 -2.54 90) (length 1.524) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#FLG" (at 0 1.905 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol telling ERC where power comes from (connector, battery)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "flag power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "PWR_FLAG_1_1"  (pin power_out line (at 0 0 90) (length 0) (name "pwr" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+)
+(symbol (lib_id "pi5_buck:XT60PW-M") (at 38.1 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "094a53d3-1621-52d4-9e88-d4cde5ee47db") (property "Reference" "J401" (at 35.56 71.12 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "XT60PW-M" (at 35.56 87.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 38.1 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C2913282.html" (at 38.1 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "AMASS XT60PW male, right-angle PCB mount, 30 A continuous; battery input (2S-6S LiPo)" (at 38.1 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "XT60PW-M" (at 38.1 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "AMASS" (at 38.1 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "006a5b6b-1250-5592-98ba-131abfedff51")) (pin "2" (uuid "c50fc31d-0ae7-56a1-b8f9-16c90b593211")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "J401") (unit 1)))))
+(symbol (lib_id "pi5_buck:Fuse_0453010") (at 55.88 76.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ed5d857c-326c-5077-90bf-188330cc8c57") (property "Reference" "F401" (at 53.34 73.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10A" (at 53.34 80.01 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 55.88 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/453" (at 55.88 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "10 A very fast-acting NANO2 SMD fuse, 125 V AC/DC, 5.6 mOhm, melting I2t 26 A2s" (at 55.88 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0453010.MR" (at 55.88 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Littelfuse" (at 55.88 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1f162822-a7eb-5274-9300-4b47659ca00e")) (pin "2" (uuid "b9f7fc01-b202-52da-8d4e-1df383d4c0df")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "F401") (unit 1)))))
+(symbol (lib_id "pi5_buck:DMP4015SK3") (at 78.74 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0e13f4fa-c934-5b25-b4e3-6456544304eb") (property "Reference" "Q401" (at 81.28 83.82 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "DMP4015SK3" (at 81.28 86.36 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 78.74 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP4015SK3.pdf" (at 78.74 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "-40 V P-MOSFET, RDS(on) 11 mOhm at VGS=-10 V / 15 mOhm at -4.5 V, VGS max +/-25 V, TO-252 (DPAK)" (at 78.74 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "DMP4015SK3-13" (at 78.74 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Diodes Inc." (at 78.74 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "3262e041-5752-5678-af16-d7c02ab67fb0")) (pin "3" (uuid "828def99-7020-5cfd-acae-67648cf9f8f1")) (pin "1" (uuid "5e042352-7217-534f-9840-b317458f0c69")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "Q401") (unit 1)))))
+(symbol (lib_id "pi5_buck:BZX84C12") (at 93.98 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "60e90afe-e4d7-5fda-88a6-5dfea4c890e2") (property "Reference" "D401" (at 96.52 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "BZX84C12" (at 96.52 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 93.98 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.diodes.com/assets/Datasheets/BZX84C2V4-BZX84C51.pdf" (at 93.98 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "12 V 250 mW zener, SOT-23 (1 A, 2 NC, 3 K)" (at 93.98 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "BZX84C12-7-F" (at 93.98 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Diodes Inc." (at 93.98 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "3" (uuid "9d0077ff-3b64-5414-ac8b-87502a315c2a")) (pin "1" (uuid "88ec7064-3b4e-5846-8245-5cc7664eff02")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "D401") (unit 1)))))
+(symbol (lib_id "Device:R") (at 86.36 97.79 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6089be1b-1bbd-5e6f-a611-22b59d412df5") (property "Reference" "R401" (at 88.9 96.52 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "47k" (at 88.9 99.06 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 86.36 97.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 86.36 97.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Gate pull-down to battery negative: turns Q401 on" (at 86.36 97.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0513ff4d-1231-56eb-9085-48e31db082a8")) (pin "2" (uuid "23c3b2a2-e197-5cc5-bcd1-bac5d03c2426")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "R401") (unit 1)))))
+(symbol (lib_id "pi5_buck:SMBJ28A") (at 121.92 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7720ca17-691d-581c-8d34-de0ae88d5293") (property "Reference" "D402" (at 124.46 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SMBJ28A" (at 124.46 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Diode_SMD:D_SMB" (at 121.92 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.littelfuse.com/products/tvs-diodes/surface-mount/smbj" (at 121.92 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "600 W unidirectional TVS, VRWM 28 V, VBR 31.1 V min, SMB" (at 121.92 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "SMBJ28A" (at 121.92 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Littelfuse" (at 121.92 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c598bee7-9cf0-52c5-8266-4a8f1a95541b")) (pin "2" (uuid "bbe3a5e9-a804-5fdb-8e60-8f43eba4ba90")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "D402") (unit 1)))))
+(wire (pts (xy 43.18 76.2) (xy 52.07 76.2)) (stroke (width 0) (type default)) (uuid "fca12189-6811-4a23-bbc5-962fbe57cfb0"))
+(wire (pts (xy 59.69 76.2) (xy 73.66 76.2)) (stroke (width 0) (type default)) (uuid "a8da2ef7-426f-4c1c-acbf-16fb75716923"))
+(wire (pts (xy 83.82 76.2) (xy 93.98 76.2)) (stroke (width 0) (type default)) (uuid "f4f8172a-29bd-4662-8a4e-ca30a9eb6e4d"))
+(wire (pts (xy 93.98 76.2) (xy 121.92 76.2)) (stroke (width 0) (type default)) (uuid "cff81c70-ca08-4913-8506-5c7b0c09308f"))
+(wire (pts (xy 121.92 76.2) (xy 139.7 76.2)) (stroke (width 0) (type default)) (uuid "a428b0ba-7bf7-4241-ae27-b62c25957f42"))
+(wire (pts (xy 139.7 76.2) (xy 152.4 76.2)) (stroke (width 0) (type default)) (uuid "8e144bb6-174d-4936-a441-4b2cf91059b7"))
+(wire (pts (xy 152.4 76.2) (xy 165.1 76.2)) (stroke (width 0) (type default)) (uuid "9e3c7a39-6980-41c2-9379-306ed1074503"))
+(junction (at 93.98 76.2) (diameter 0) (color 0 0 0 0) (uuid "aeae0b46-c8a7-429c-b635-658d72d0ea93"))
+(junction (at 121.92 76.2) (diameter 0) (color 0 0 0 0) (uuid "70f36125-6751-440b-84df-248e38f55766"))
+(junction (at 139.7 76.2) (diameter 0) (color 0 0 0 0) (uuid "5ff28383-9994-4035-9cd4-870c56b79d5f"))
+(junction (at 152.4 76.2) (diameter 0) (color 0 0 0 0) (uuid "72c0f1e2-bd57-48d0-b3ec-2ce1bbf36879"))
+(hierarchical_label "VIN" (shape output) (at 165.1 76.2 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e4dc48be-ded9-4e9c-902d-51e4da178470"))
+(wire (pts (xy 78.74 83.82) (xy 78.74 91.44)) (stroke (width 0) (type default)) (uuid "7eaf0efa-3c38-4862-ac7c-d097242c8a70"))
+(wire (pts (xy 78.74 91.44) (xy 86.36 91.44)) (stroke (width 0) (type default)) (uuid "2120a05a-959c-4378-9aff-a57ea4cf5e03"))
+(wire (pts (xy 86.36 91.44) (xy 93.98 91.44)) (stroke (width 0) (type default)) (uuid "b82b38f3-83c9-4b11-b498-9f7c4c066f54"))
+(junction (at 86.36 91.44) (diameter 0) (color 0 0 0 0) (uuid "3baa4fb8-5005-44fd-9354-170c8702be80"))
+(wire (pts (xy 93.98 83.82) (xy 93.98 91.44)) (stroke (width 0) (type default)) (uuid "2119c9cb-20c9-4b6a-9958-4ba8ed1b39df"))
+(wire (pts (xy 86.36 91.44) (xy 86.36 93.98)) (stroke (width 0) (type default)) (uuid "8ee343ab-480f-4c4f-b910-6ac6a68db27e"))
+(wire (pts (xy 43.18 81.28) (xy 45.72 81.28)) (stroke (width 0) (type default)) (uuid "83fbff78-c201-4eca-befd-4372fe68b1f5"))
+(wire (pts (xy 45.72 81.28) (xy 45.72 104.14)) (stroke (width 0) (type default)) (uuid "52ef4256-5eca-49b9-bdf8-ee3016975b7d"))
+(wire (pts (xy 45.72 104.14) (xy 86.36 104.14)) (stroke (width 0) (type default)) (uuid "675efc36-a0b3-4362-a594-ad05a2568c19"))
+(wire (pts (xy 86.36 104.14) (xy 121.92 104.14)) (stroke (width 0) (type default)) (uuid "9ebe1a8b-01ea-43dc-a441-aac4844668bf"))
+(wire (pts (xy 121.92 104.14) (xy 139.7 104.14)) (stroke (width 0) (type default)) (uuid "dc0f09e4-33a4-472e-9152-4c87cbf3038f"))
+(wire (pts (xy 139.7 104.14) (xy 165.1 104.14)) (stroke (width 0) (type default)) (uuid "306f3722-fec7-4fd5-a5a2-29f2c4aa5a54"))
+(junction (at 86.36 104.14) (diameter 0) (color 0 0 0 0) (uuid "ec8a9eb6-b1d6-4e9c-8b5e-5b047411e804"))
+(junction (at 121.92 104.14) (diameter 0) (color 0 0 0 0) (uuid "797201e1-374f-48b9-8ddb-ca333b9f8a61"))
+(junction (at 139.7 104.14) (diameter 0) (color 0 0 0 0) (uuid "f02fd506-2301-41e5-afa3-c2ae65011ff4"))
+(wire (pts (xy 86.36 101.6) (xy 86.36 104.14)) (stroke (width 0) (type default)) (uuid "3823da75-dba4-4e68-a91c-728a03db2c9d"))
+(wire (pts (xy 121.92 83.82) (xy 121.92 104.14)) (stroke (width 0) (type default)) (uuid "5f43f5a9-ff06-4db5-a152-c17c86cc31fb"))
+(hierarchical_label "VIN_RTN" (shape passive) (at 165.1 104.14 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a5cfcbf1-a3f8-4acb-88b6-014f10c1e3e0"))
+(symbol (lib_id "pi5_buck:TestPoint") (at 139.7 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7bc48cce-9e69-5ae0-9a63-34f790e3f03a") (property "Reference" "TP401" (at 141.224 72.136 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "VIN" (at 141.224 74.422 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 139.7 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 139.7 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Test point, 1.5 mm SMD pad" (at 139.7 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b797b5f8-b271-5c6a-bc93-b25939c6c404")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "TP401") (unit 1)))))
+(wire (pts (xy 139.7 104.14) (xy 139.7 109.22)) (stroke (width 0) (type default)) (uuid "7459e0e7-d11d-4dcf-a87c-e3b3a07f0a79"))
+(symbol (lib_id "pi5_buck:TestPoint") (at 139.7 106.68 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3def13c3-5224-5bd6-9c3c-bfa2029acc21") (property "Reference" "TP402" (at 141.224 105.156 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "VIN_RTN" (at 141.224 107.442 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 139.7 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 139.7 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Test point, 1.5 mm SMD pad" (at 139.7 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3722754c-98bc-5272-a0bd-81e43b78ca03")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "TP402") (unit 1)))))
+(symbol (lib_id "pi5_buck:PWR_FLAG") (at 152.4 76.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "965b9445-ae53-5fb6-8cf8-9116922fe6ed") (property "Reference" "#FLG401" (at 152.4 78.105 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 152.4 72.39 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol telling ERC where power comes from (connector, battery)" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "78bda4a0-703b-51ab-83c8-0ef0dd6a6bd3")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60" (reference "#FLG401") (unit 1)))))
+(text "INPUT PROTECTION - 2S to 6S LiPo (7-26 V)" (exclude_from_sim no) (at 25.4 45.72 0) (effects (font (size 1.778 1.778) (bold yes)) (justify left top)) (uuid "7166bb9a-2ae4-450e-8af1-f46ba956f9d2"))
+(text "F401: 10 A very fast fuse, first part in the path: it opens on a shorted MOSFET, a crowbar event or a\n      reversed battery (through D402).\nQ401: reverse-polarity P-MOSFET. Drain on the battery side, so the body diode points to the load.\n      Battery right way round: R401 pulls the gate to battery negative, Q401 is fully on (11 mOhm).\n      Battery reversed: gate and drain are both at +V, VGS = 0, the body diode blocks.\nD401: holds VGS at -12 V when Vin reaches 26 V (Q401 VGS max is +/-25 V).\nD402: absorbs hot-plug ringing. C101/C102 (hybrid polymer, 27 mOhm ESR) damp the LC ringing of the\n      battery leads; ceramics alone could ring to 2 x Vin." (exclude_from_sim no) (at 25.4 119.38 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "12f6cd97-61af-4103-af64-3bfd29e482da"))
+
+(embedded_fonts no))

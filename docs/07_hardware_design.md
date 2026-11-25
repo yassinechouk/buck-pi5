@@ -2,23 +2,25 @@
 
 This chapter turns the LTspice model into a schematic with real, orderable parts. It records why each part was chosen, the numbers that justify it, and every place where the hardware differs from the simulated circuit.
 
-Schematic: [`docs/hardware/schematic.pdf`](hardware/schematic.pdf) (KiCad 10 project in [`hardware/kicad/`](../hardware/kicad/)).
+KiCad 10 project: [`hardware/kicad/`](../hardware/kicad/). The PDF [`docs/hardware/schematic.pdf`](hardware/schematic.pdf) still shows the first four sheets; it will be replotted from KiCad 10 with all eight.
+PCB: [08_pcb_design.md](08_pcb_design.md).
 Bill of materials: [`hardware/bom/analog-buck-pi5_bom.csv`](../hardware/bom/analog-buck-pi5_bom.csv).
 
 ## Sheet structure
 
 | Sheet | Contents | Status |
 |---|---|---|
-| root | One block per function and the signals between them | done |
-| `power_stage` | Q101, D101, L101, input and output capacitors, snubber, shunt R103, output TVS | done |
-| `gate_drive` | TPS28225 driver on the 5 V rail, bootstrap capacitor, gate resistor | done |
+| root | One block per function; nets joined by labels on the sheet-pin stubs | done |
+| `input_protection` | XT60 input, 10 A fuse, reverse-polarity PMOS + 12 V zener, input TVS | done |
+| `bias_supply` | TPS7B6950 LDO: Vin → +5 V for the control, the protections and the driver | done |
 | `control` | 2.495 V reference, soft-start, type III error amplifier, 100 kHz triangle oscillator, duty clamp, PWM comparator | done |
-| `input_protection` | Fuse, reverse-polarity PMOS | next |
-| `bias_supply` | Vin → +5 V regulator for the control circuitry and the driver | next |
-| `protection` | OVP, crowbar, latched current limit | next |
-| `output` | USB-C connector | next |
+| `gate_drive` | TPS28225 driver on the 5 V rail, bootstrap capacitor, gate resistor | done |
+| `power_stage` | Q101, D101, L101, input and output capacitors, snubber, shunt R103, output TVS | done |
+| `protection` | Current-sense amplifier, latched OVP with its own reference, SCR crowbar, latched current limit, fault LED | done |
+| `output` | USB-C receptacle (power source), CC pull-ups, output LED, mounting holes | done |
 
-Reference designators are numbered per sheet: 1xx power stage, 2xx gate drive, 3xx control.
+Reference designators are numbered per sheet: 1xx power stage, 2xx gate drive, 3xx control,
+4xx input protection, 5xx bias supply, 6xx protection, 7xx output.
 
 ## Gate drive: one 5 V rail for the control and the driver
 
@@ -30,7 +32,7 @@ The IR2104 considered first needs a 10–20 V supply (UVLO 8.9 V typical). Deriv
 | C201 (bootstrap) | 220 nF X7R | Q101 needs 4.6 nC: droop ≈ 4.6 nC / 220 nF ≈ 21 mV per cycle |
 | C202 (VDD) | 1 µF X7R | Datasheet range 0.22–4.7 µF |
 | R202 (gate) | 4.7 Ω | Slows the switch-node edge; to be tuned on the board |
-| R201 (EN/PG) | 100 kΩ pull-up | Datasheet: ≥ 20 kΩ. A protection latch can pull EN/PG low |
+| R201 (EN/PG) | 100 kΩ pull-up | Datasheet: ≥ 20 kΩ. The protections act on `VC`, not on EN/PG |
 | LGATE | not connected | Asynchronous buck: no low-side MOSFET |
 
 Points to watch:
@@ -55,7 +57,7 @@ Points to watch:
 | D102 | Littelfuse SMBJ5.0A | V_RWM 5 V, V_BR 6.4 V min | Output TVS from the model |
 | R101 | 10 kΩ gate–source | — | Keeps Q101 off while the driver is unpowered. Not in the model |
 
-**Shunt position.** As in the LTspice model, R103 sits in the input return between `VIN_RTN` (battery −, input capacitors) and `GND`. It therefore carries the Q101 current pulses, which the latched current limit compares to 7.5 A. A consequence for the layout: R103 is inside the hot loop (C103–C106 → Q101 → D101 → R103), so its footprint must be compact and low-inductance, and it must be the only link between `GND` and `VIN_RTN`.
+**Shunt position.** As in the LTspice model, R103 sits in the input return between `VIN_RTN` (battery −, input capacitors) and `GND`. It therefore carries the Q101 current pulses, which the latched current limit compares to 7.5 A (1.50 V at 0.20 V/A). A consequence for the layout: R103 is inside the hot loop (C103–C106 → Q101 → D101 → R103), so its footprint must be compact and low-inductance, and it must be the only link between `GND` and `VIN_RTN`.
 
 ### First-order loss budget (typical datasheet values, to be confirmed)
 
@@ -70,7 +72,7 @@ Points to watch:
 | **Total (power stage)** | **≈ 1.1 W** | **≈ 2.1 W** |
 | Efficiency (25.9 W out) | ≈ 96 % | ≈ 92 % |
 
-The bias regulator (Vin → 5 V) is not included yet. Its loss grows with Vin and will lower the efficiency at 26 V.
+Add the bias regulator: ≈ 0.1 W at 7 V and ≈ 0.32 W at 26 V. The efficiency at 26 V drops to ≈ 91 %.
 
 ## Control
 
@@ -86,7 +88,53 @@ The bias regulator (Vin → 5 V) is not included yet. Its loss grows with Vin an
 
 **Why a duty clamp.** In the model the gate driver was ideal and could stay on at 100 % duty. A bootstrap driver cannot: C201 only recharges while D101 conducts. Clamping V_C below the top of the triangle (4 V) guarantees a short off-time every cycle. At Vin = 7 V and 5 A the loop needs D ≈ 0.82, so 93 % leaves margin for load steps.
 
-**Why R307.** In the model, the OVP and the current limit pull `vc` to 0 V with a 2N7002, which would short the op-amp output on a real board. R307 separates the op-amp output (`VC_OUT`) from the comparator input (`VC`): the protections now pull down a 10 kΩ node (0.5 mA) instead of fighting the TLV9062.
+**Why R307 is 10 kΩ.** The model already separates the op-amp output from `vc` with R12 = 1 kΩ, so that the 2N7002 of the OVP and of the current limit can pull `vc` to 0 V without shorting the op-amp. R307 is that same resistor, raised to 10 kΩ: a pull-down then draws 0.5 mA instead of 5 mA from the TLV9062, and the duty clamp (D301, R308/R309) sees a higher source impedance.
+
+## Input protection
+
+| Ref | Part | Numbers |
+|---|---|---|
+| J401 | AMASS XT60PW-M (right angle) | 30 A contacts, keyed: a reversed plug cannot be inserted, Q401 covers miswired leads |
+| F401 | Littelfuse 0453010.MR (NANO2, very fast) | 10 A, 125 V, 5.6 mΩ, melting I²t 26 A²s. First part in the path: it opens on a shorted Q101 (through the crowbar) or a reversed battery (through D402) |
+| Q401 | Diodes DMP4015SK3 (−40 V PMOS, DPAK) | 11 mΩ at −10 V, 15 mΩ at −4.5 V: 0.2 W at 4 A input. Drain on the battery side, so the body diode points to the load |
+| D401 + R401 | BZX84C12 + 47 kΩ | V_GS held at −12 V when Vin = 26 V (V_GS max ±25 V); 0.3 mA in the zener |
+| D402 | SMBJ28A | Absorbs hot-plug ringing. The real damping comes from C101/C102 (hybrid polymer, 27 mΩ ESR): ceramics alone could ring to 2 × Vin |
+
+## Bias supply
+
+| Ref | Part | Numbers |
+|---|---|---|
+| U501 | TI TPS7B6950 (SOT-223) | 4–40 V in (45 V transient), 150 mA, 15 µA IQ, dropout 450 mV at 100 mA: the 5 V rail holds down to Vin ≈ 5.5 V, below the 2S minimum |
+| C501–C504 | 1 µF 50 V + 100 nF in, 10 µF 16 V + 100 nF out | Datasheet: 2.2–100 µF ceramic at the output |
+
+Load ≈ 15 mA (driver 0.5 mA, two TL431 at 2.5 mA, op-amps, comparators, LEDs): 0.32 W in U501 at 26 V. That loss adds ≈ 1.2 % to the efficiency figure at 26 V.
+
+## Protection
+
+The circuit is the one simulated in [04_protections.md](04_protections.md), with real parts:
+
+| Function | Parts | Numbers |
+|---|---|---|
+| Current amplifier | U601A TLV9062, R601 1 kΩ, C601 150 pF, R602 10 kΩ, R603 220 kΩ | Inverting gain 220k / (1k + 10k) = 20 → 0.20 V/A on the 10 mΩ shunt; 150 ns filter. In+ goes to the Kelvin pad E2 (ISENSE_REF), not to GND |
+| Current limit | U602B TLV3202, R611/R612 (1.50 V from VREF), latch D603 + R614 | Trips at 7.5 A peak; latched until the battery is removed |
+| OVP | U602A TLV3202, R605 124 kΩ / R606 100 kΩ, C602 470 pF, latch D601 + R607, clamp D602 | Trips at 2.495 × 2.24 = 5.59 V |
+| OVP reference | U603 TL431 + R604 | Separate from the regulation reference U303, so one failed reference cannot also blind the OVP |
+| Stop switching | Q601, Q604 2N7002 on `VC` | Pull `VC` to 0 V through R307: the PWM output stays low |
+| Crowbar | Q603 ST TN2010H-6G (20 A SCR, D²PAK), Q602 MMBT3904, R608–R610 | See the deviation below |
+| Fault LED | D604 BAT54C (OR of OVP and OC), R615, D605 red | Shows which board latched off |
+
+**Deviation: crowbar gate drive.** The model drives the SCR gate from the comparator through a 2.7 V zener. With real parts that has no margin: the TLV3202 sources 15 mA minimum (short-circuit current), and the TN2010H needs up to 10 mA at up to 1.3 V. The hardware uses an emitter follower (Q602) whose collector sits on VOUT itself, so the gate current (≈ 100 mA through R609 = 27 Ω) comes from the output that has to be shorted. F401's melting I²t (26 A²s) is far below the SCR rating (162 A²s), so the SCR survives until the fuse opens.
+
+## Output
+
+| Ref | Part | Numbers |
+|---|---|---|
+| J701 | Amphenol 12401610E4#2A USB-C receptacle | 5 A on VBUS (4 pins) |
+| R701, R702 | 10 kΩ CC1/CC2 to VBUS | Advertise a 3.0 A Type-C source. There is no USB-PD |
+| D701 + R703 | Green LED, 2.2 kΩ | 1.4 mA |
+| H1–H4 | M2.5 plated holes | Raspberry Pi 5 pattern, tied to GND |
+
+The Pi 5 asks for 5 A through USB-PD. With a 3 A Type-C advertisement it limits its USB ports to 600 mA. `usb_max_current_enable=1` in `config.txt` lifts that limit: this supply is sized for 5 A. VBUS is always on, whereas a compliant Type-C source would keep it off until a sink is attached. That is a known limitation, documented in [06_limitations.md](06_limitations.md).
 
 ## Differences from the simulated circuit
 
@@ -97,15 +145,13 @@ The bias regulator (Vin → 5 V) is not included yet. Its loss grows with Vin an
 | V_REF 2.5 V → 2.495 V (TL431) | Real reference | V_OUT 5.165 V instead of 5.175 V |
 | Ideal triangle → oscillator U302A + U301B | Real circuit | Check amplitude and frequency drift |
 | R101 gate pull-down, C110/C111 output ceramics | Good practice | Negligible effect on the loop, to confirm |
+| R12 1 kΩ → R307 10 kΩ | Lighter load on the op-amp when a protection latches | Check the clamp level in simulation |
+| Crowbar gate: zener drive → emitter follower Q602 from VOUT | Comparator drive too weak for the SCR in the worst case | Re-simulate `tb_m1_short` with Q602 |
+| Separate reference U603 for the OVP | Real part (the model used a second ideal source) | none |
 
 ## ERC status
 
-The schematic is checked with KiCad's ERC. The remaining items are all expected until the next sheets exist:
-- sheet pins VIN, VIN_RTN, ISENSE, ISENSE_REF, VC and VREF are not connected yet (input_protection and protection sheets);
-- the +5 V and GND nets have no driving source yet (bias_supply sheet);
-- the hierarchical labels ISENSE and ISENSE_REF have a single pin each (shunt sense pads).
-
-There are no pin conflicts, no library or footprint issues, and no unannotated parts.
+KiCad 10 ERC: **0 errors, 0 warnings** on all eight sheets. Only the four tests KiCad ignores by default are skipped. PWR_FLAGs mark VIN (from the battery) and GND (fed through R103); +5 V is driven by the LDO output.
 
 ## Library
 
@@ -119,5 +165,10 @@ Parts that are not in the KiCad standard library have a project symbol in `hardw
 | R_Shunt_WSK2512 | `Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm` | I1 = 1, E1 = 2, E2 = 3, I2 = 4 |
 | TLV9062, TLV3202 | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | standard dual pinout (units A, B, power) |
 | TL431LI | `Package_TO_SOT_SMD:SOT-23` | K = 1, REF = 2, A = 3 (DBZ, K-R-A) |
+| DMP4015SK3 | `Package_TO_SOT_SMD:TO-252-2` | G = 1, D = 2 (tab), S = 3 |
+| TPS7B6950 | `Package_TO_SOT_SMD:SOT-223-3_TabPin2` | IN = 1, GND = 2 + tab, OUT = 3 |
+| TN2010H-6G | `Package_TO_SOT_SMD:TO-263-2` | K = 1, A = 2 (tab), G = 3 (to confirm against the ST drawing) |
+| BZX84C12, MMBT3904, 2N7002, BAT54C | `Package_TO_SOT_SMD:SOT-23` | standard SOT-23 pinouts (see each symbol's description) |
+| XT60PW-M, USB_C_12401610E4, Fuse_0453010 | AMASS, Amphenol and Littelfuse footprints of the KiCad library | pad 1 = + on the XT60 |
 
 The footprints still have to be checked one by one against each datasheet's land pattern before the layout (for example the TDSON-8 FL variant of Q101 and the thickness option of the WSK2512 footprint).

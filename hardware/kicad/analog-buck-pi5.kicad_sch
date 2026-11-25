@@ -1,441 +1,59 @@
-(kicad_sch
-	(version 20260306)
-	(generator "eeschema")
-	(generator_version "10.0")
-	(uuid "0e460384-3a92-48be-8fd9-fa1fa6b98f9e")
-	(paper "A4")
-	(title_block
-		(title "Analog 5 V / 5 A buck for Raspberry Pi 5")
-		(date "2026-11-24")
-		(rev "0.2")
-		(company "github.com/yassinechouk/analog-buck-pi5")
-	)
-	(lib_symbols)
-	(text "Signal flow: control -> PWM -> gate_drive -> GATE/SW -> power_stage -> VOUT -> back to control (feedback)"
-		(exclude_from_sim no)
-		(at 25.4 27.94 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "078772d1-d086-4202-8ea1-d3dac98064fc")
-	)
-	(text "Next sheets: input_protection (fuse, reverse-polarity PMOS -> VIN / VIN_RTN), bias_supply (Vin -> +5V),\nprotection (OVP + crowbar + latched current limit: ISENSE, ISENSE_REF, VC, VREF), output (USB-C).\nTheir sheet pins are left unconnected on purpose until those sheets exist."
-		(exclude_from_sim no)
-		(at 25.4 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "249498c7-c1b7-45a9-8595-cd1d1cebbc22")
-	)
-	(wire
-		(pts
-			(xy 15.24 38.1) (xy 254 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a905c2f-62a7-46d7-8677-a3c35d5f8845")
-	)
-	(wire
-		(pts
-			(xy 241.3 58.42) (xy 254 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69ef1dfd-53ad-44ee-8fec-bc5ebd674660")
-	)
-	(wire
-		(pts
-			(xy 15.24 58.42) (xy 25.4 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74a49079-8659-4a13-af3b-760b0081cd65")
-	)
-	(wire
-		(pts
-			(xy 254 58.42) (xy 254 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7aa44801-9fa5-4e31-af26-150f5910f29f")
-	)
-	(wire
-		(pts
-			(xy 15.24 38.1) (xy 15.24 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e4510f5-3978-479f-bfab-29a2d11004d2")
-	)
-	(wire
-		(pts
-			(xy 152.4 68.58) (xy 177.8 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8995f6af-f27e-437c-a899-a613e271f4df")
-	)
-	(wire
-		(pts
-			(xy 76.2 58.42) (xy 101.6 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fc9a771-b005-4d65-80f1-402ecf22fa17")
-	)
-	(wire
-		(pts
-			(xy 152.4 58.42) (xy 177.8 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e19a763d-95f3-4757-9ff4-62632caf113a")
-	)
-	(label "SW"
-		(at 160.02 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "367cf86c-32a5-4833-9d5b-bc08ad699bb6")
-	)
-	(label "VOUT"
-		(at 132.08 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6083b555-3c1e-4cc2-a7e6-50e0a2a82e61")
-	)
-	(label "PWM"
-		(at 83.82 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a97d9e34-fa23-4471-bcd0-1dba078e4ed8")
-	)
-	(label "GATE"
-		(at 160.02 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef1ee0d4-2a92-4465-85c1-62f7f5b42a11")
-	)
-	(sheet
-		(at 25.4 50.8)
-		(size 50.8 50.8)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3")
-		(property "Sheetname" "control"
-			(at 25.4 50.0884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "control.kicad_sch"
-			(at 25.4 102.1846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VOUT_SENSE" input
-			(at 25.4 58.42 180)
-			(uuid "8c5a8987-911f-4513-8bd1-5bc07234526c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PWM" output
-			(at 76.2 58.42 0)
-			(uuid "fee0a4b1-7e6c-4811-b767-c9db475e7dc2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VC" bidirectional
-			(at 40.64 101.6 270)
-			(uuid "25898b23-26e0-4d82-8b85-efc3ee47bf89")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VREF" output
-			(at 55.88 101.6 270)
-			(uuid "f1197336-07d9-491e-a18d-4e0bb28552bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "analog-buck-pi5"
-				(path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 177.8 50.8)
-		(size 63.5 50.8)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "eab27584-93c3-4a34-bfb2-764c80bead50")
-		(property "Sheetname" "power_stage"
-			(at 177.8 50.0884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power_stage.kicad_sch"
-			(at 177.8 102.1846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "GATE" input
-			(at 177.8 58.42 180)
-			(uuid "ffe3308c-27b6-4f37-854e-9f397afc1173")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SW" bidirectional
-			(at 177.8 68.58 180)
-			(uuid "15ef695e-886c-4d2a-9851-7abe068bfd33")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VIN" input
-			(at 177.8 81.28 180)
-			(uuid "9e7dcf4e-5730-477e-b5fe-e2b32fbddebb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VIN_RTN" passive
-			(at 177.8 91.44 180)
-			(uuid "79c080ba-962a-4d86-bfcd-95896c3be295")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VOUT" output
-			(at 241.3 58.42 0)
-			(uuid "a99947ee-0172-4bed-ae54-932424320efa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ISENSE" output
-			(at 198.12 101.6 270)
-			(uuid "0235a57f-9d17-486a-a0cf-b63363ba29d7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ISENSE_REF" output
-			(at 213.36 101.6 270)
-			(uuid "4849db55-befa-48f5-b8bd-fbb5d5ed9216")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "analog-buck-pi5"
-				(path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 101.6 50.8)
-		(size 50.8 50.8)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f8365d29-c1f1-47a7-b2ae-9e518d3b556a")
-		(property "Sheetname" "gate_drive"
-			(at 101.6 50.0884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "gate_drive.kicad_sch"
-			(at 101.6 102.1846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "PWM" input
-			(at 101.6 58.42 180)
-			(uuid "7865f4db-c7b4-4e93-b280-a18857ef2899")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GATE" output
-			(at 152.4 58.42 0)
-			(uuid "6c1a94ff-5063-4d6f-a54d-db04483c3e47")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SW" bidirectional
-			(at 152.4 68.58 0)
-			(uuid "535e062b-9402-44a3-945f-58f82511981f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "analog-buck-pi5"
-				(path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
-)
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "0e460384-3a92-48be-8fd9-fa1fa6b98f9e") (paper "A4") (title_block (title "Analog 5 V / 5 A buck for Raspberry Pi 5") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(lib_symbols)
+(wire (pts (xy 63.5 53.34) (xy 68.58 53.34)) (stroke (width 0) (type default)) (uuid "dc6fad6b-e8c6-411f-a160-6f1b53e603d9"))
+(label "VIN" (at 68.58 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3a3c27ef-a0da-48fd-90f7-267ab1a94dfa"))
+(wire (pts (xy 63.5 58.42) (xy 68.58 58.42)) (stroke (width 0) (type default)) (uuid "fb7cab7e-d325-414a-b319-be96d828d043"))
+(label "VIN_RTN" (at 68.58 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f987f0ab-2c0c-45bf-b6d6-84c3a1815011"))
+(wire (pts (xy 25.4 124.46) (xy 20.32 124.46)) (stroke (width 0) (type default)) (uuid "cb25084f-48ea-48a7-9fe2-533072239fae"))
+(label "VIN" (at 20.32 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d1e79259-706a-4a15-bf22-cae7ca3a0fbb"))
+(wire (pts (xy 93.98 124.46) (xy 88.9 124.46)) (stroke (width 0) (type default)) (uuid "051d4860-ec86-4e0a-a72b-fa9dc75cd185"))
+(label "VOUT" (at 88.9 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cc550407-aeca-4b50-94c4-3d540f56ee70"))
+(wire (pts (xy 132.08 124.46) (xy 137.16 124.46)) (stroke (width 0) (type default)) (uuid "af282f99-0f55-4cb5-a3b0-b2d088b0a6c0"))
+(label "PWM" (at 137.16 124.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f5ba98e3-d21f-4089-8dbb-de97f332f904"))
+(wire (pts (xy 132.08 129.54) (xy 137.16 129.54)) (stroke (width 0) (type default)) (uuid "d6e8cddf-dfe3-4484-b2eb-dc37f0f9d613"))
+(label "VC" (at 137.16 129.54 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2f643e30-3332-46f5-a93d-31037b6d8ec2"))
+(wire (pts (xy 132.08 134.62) (xy 137.16 134.62)) (stroke (width 0) (type default)) (uuid "d468d624-8acc-4f0a-adda-074e7779ec3f"))
+(label "VREF" (at 137.16 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4252c775-e339-4644-ac18-aae7abbf32e6"))
+(wire (pts (xy 93.98 53.34) (xy 88.9 53.34)) (stroke (width 0) (type default)) (uuid "e3f05396-1e2c-45e2-99f8-8868dc91e5db"))
+(label "PWM" (at 88.9 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "07b75dfd-c0d3-4b7b-8751-0c980de490b6"))
+(wire (pts (xy 132.08 53.34) (xy 137.16 53.34)) (stroke (width 0) (type default)) (uuid "d75765a2-2e93-4f60-9b42-bb9690fd76b4"))
+(label "GATE" (at 137.16 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3cfdfc02-727d-4324-b719-31a0e0c88490"))
+(wire (pts (xy 132.08 58.42) (xy 137.16 58.42)) (stroke (width 0) (type default)) (uuid "1b554e42-3e11-4c61-9f7c-f727f1de9ff6"))
+(label "SW" (at 137.16 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b101e648-b280-4e4d-8034-f8c60ee89219"))
+(wire (pts (xy 162.56 53.34) (xy 157.48 53.34)) (stroke (width 0) (type default)) (uuid "3cc268a2-bce2-4d63-8262-0cc96be1687a"))
+(label "GATE" (at 157.48 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "999d0437-f9e4-4a54-9042-c432ead38c12"))
+(wire (pts (xy 162.56 58.42) (xy 157.48 58.42)) (stroke (width 0) (type default)) (uuid "16b22154-ce5c-42f1-8e9d-4101a8de9e50"))
+(label "SW" (at 157.48 58.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d225d5ac-0904-4764-b168-21ca2d9b4802"))
+(wire (pts (xy 162.56 63.5) (xy 157.48 63.5)) (stroke (width 0) (type default)) (uuid "47e3f204-6237-4236-9bb2-b34d9cdc8a5d"))
+(label "VIN" (at 157.48 63.5 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b17f2580-bf0e-4d58-8559-7bfa3300acf3"))
+(wire (pts (xy 162.56 68.58) (xy 157.48 68.58)) (stroke (width 0) (type default)) (uuid "75701b10-be3e-4725-ab70-6a8f32d13d3a"))
+(label "VIN_RTN" (at 157.48 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "52fdd8d3-2f55-4ec2-95a5-121b21f1ec3c"))
+(wire (pts (xy 200.66 53.34) (xy 205.74 53.34)) (stroke (width 0) (type default)) (uuid "6c080bbe-cdad-4e1d-a334-7a53eed9e645"))
+(label "VOUT" (at 205.74 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "affc74eb-56b7-4698-b4a3-27d58946d7ca"))
+(wire (pts (xy 200.66 58.42) (xy 205.74 58.42)) (stroke (width 0) (type default)) (uuid "b9420837-b43a-4b2a-aae4-84462bcd44f3"))
+(label "ISENSE" (at 205.74 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8e2f52ab-d8bd-488e-a6dd-c09451a05751"))
+(wire (pts (xy 200.66 63.5) (xy 205.74 63.5)) (stroke (width 0) (type default)) (uuid "a0ed6303-50c5-42bc-a376-1efcd4c6dc0e"))
+(label "ISENSE_REF" (at 205.74 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1c6758ad-77df-4c51-be4b-09f9cf3936d4"))
+(wire (pts (xy 162.56 124.46) (xy 157.48 124.46)) (stroke (width 0) (type default)) (uuid "6af127b9-b326-44fa-9136-4b3f2fecca92"))
+(label "VOUT" (at 157.48 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cff01e45-f596-405f-9633-8ed4f610ab66"))
+(wire (pts (xy 162.56 129.54) (xy 157.48 129.54)) (stroke (width 0) (type default)) (uuid "4d3e4133-6847-4fab-8bfd-814de1bddbe4"))
+(label "ISENSE" (at 157.48 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4e1f3fb4-d314-4dbb-8a3e-13b50422fa5b"))
+(wire (pts (xy 162.56 134.62) (xy 157.48 134.62)) (stroke (width 0) (type default)) (uuid "d4153428-fe16-461e-8620-6cc9e98b4db3"))
+(label "ISENSE_REF" (at 157.48 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "95fc70bc-2e4f-455e-b1c7-c6b6cd4ddec4"))
+(wire (pts (xy 162.56 139.7) (xy 157.48 139.7)) (stroke (width 0) (type default)) (uuid "d236b501-1e7b-4cd6-a2bf-866d18066348"))
+(label "VC" (at 157.48 139.7 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "66aabf7a-54e8-4ca6-bc27-eb407b0575c0"))
+(wire (pts (xy 162.56 144.78) (xy 157.48 144.78)) (stroke (width 0) (type default)) (uuid "9c652652-d73d-4cbd-ac53-bb200c2feb62"))
+(label "VREF" (at 157.48 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0462d334-5d88-44d5-b56b-49435856bb3c"))
+(wire (pts (xy 233.68 53.34) (xy 228.6 53.34)) (stroke (width 0) (type default)) (uuid "bb441b9d-7d7a-4539-8065-670f59e8c995"))
+(label "VOUT" (at 228.6 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "08173ce0-b282-4299-ac06-f55041e15381"))
+(text "ANALOG 5 V / 5 A BUCK FOR RASPBERRY PI 5 - top level" (exclude_from_sim no) (at 22.86 25.4 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left top)) (uuid "02fb73a2-8277-4320-9a0d-c37f71d03f62"))
+(text "Power: input_protection -> power_stage -> output.  Loop: control -> PWM -> gate_drive -> GATE -> power_stage\n-> VOUT -> control.  Safety: protection watches VOUT and ISENSE and pulls VC down (latched).\nNets are joined by the labels on the sheet-pin stubs. GND and +5V are global power nets.\nR103 (power_stage) is the only link between GND and VIN_RTN (battery negative)." (exclude_from_sim no) (at 22.86 172.72 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "e4328c93-e3ee-43d9-9f43-804dfd847aff"))
+(sheet (at 25.4 45.72) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60") (property "Sheetname" "input_protection" (at 25.4 45.0084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "input_protection.kicad_sch" (at 25.4 86.9446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "VIN" output (at 63.5 53.339999999999996 0) (uuid "9fd53adf-2d64-474a-bd40-b54ccfd41e7d") (effects (font (size 1.27 1.27)) (justify right))) (pin "VIN_RTN" passive (at 63.5 58.419999999999995 0) (uuid "c0afe106-3209-4354-bd81-c8bcd6ecbbc3") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "2")))))
+(sheet (at 25.4 116.84) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71") (property "Sheetname" "bias_supply" (at 25.4 116.1284 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "bias_supply.kicad_sch" (at 25.4 158.0646 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "VIN" input (at 25.4 124.46000000000001 180) (uuid "8086b044-28a4-4720-8d4d-3dfca14ea443") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "3")))))
+(sheet (at 93.98 116.84) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3") (property "Sheetname" "control" (at 93.98 116.1284 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "control.kicad_sch" (at 93.98 158.0646 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "VOUT_SENSE" input (at 93.98 124.46000000000001 180) (uuid "6f94b5fe-7c08-440d-9325-8fd49077b099") (effects (font (size 1.27 1.27)) (justify left))) (pin "PWM" output (at 132.08 124.46000000000001 0) (uuid "d9dc35df-4374-4167-870c-40d83eb11e70") (effects (font (size 1.27 1.27)) (justify right))) (pin "VC" bidirectional (at 132.08 129.54000000000002 0) (uuid "8886fecb-2348-4986-b413-1e1c1dac34be") (effects (font (size 1.27 1.27)) (justify right))) (pin "VREF" output (at 132.08 134.62 0) (uuid "7745ccf4-cad3-486d-9133-6adc56cc515b") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "4")))))
+(sheet (at 93.98 45.72) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "f8365d29-c1f1-47a7-b2ae-9e518d3b556a") (property "Sheetname" "gate_drive" (at 93.98 45.0084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "gate_drive.kicad_sch" (at 93.98 86.9446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "PWM" input (at 93.98 53.339999999999996 180) (uuid "d73bcb4a-2e10-46af-ba02-eb6915b0b151") (effects (font (size 1.27 1.27)) (justify left))) (pin "GATE" output (at 132.08 53.339999999999996 0) (uuid "04045d62-ca5d-4ec5-a5b4-ea53f76fbec8") (effects (font (size 1.27 1.27)) (justify right))) (pin "SW" bidirectional (at 132.08 58.419999999999995 0) (uuid "6192a539-0637-4157-b140-24bb26576717") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "5")))))
+(sheet (at 162.56 45.72) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "eab27584-93c3-4a34-bfb2-764c80bead50") (property "Sheetname" "power_stage" (at 162.56 45.0084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "power_stage.kicad_sch" (at 162.56 86.9446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "GATE" input (at 162.56 53.339999999999996 180) (uuid "f1d4de4e-a6b8-4a75-bcf9-ece8884a3303") (effects (font (size 1.27 1.27)) (justify left))) (pin "SW" bidirectional (at 162.56 58.419999999999995 180) (uuid "ab585014-021c-4f4e-8138-c29d1b322b93") (effects (font (size 1.27 1.27)) (justify left))) (pin "VIN" input (at 162.56 63.5 180) (uuid "61f9d9c2-29c0-49cf-b533-19033a032a85") (effects (font (size 1.27 1.27)) (justify left))) (pin "VIN_RTN" passive (at 162.56 68.58 180) (uuid "9386e574-9178-4f69-97cc-015ed0bc5607") (effects (font (size 1.27 1.27)) (justify left))) (pin "VOUT" output (at 200.66 53.339999999999996 0) (uuid "c86d6dbb-a4f1-4cb6-8c42-2b1e4f5a5eaa") (effects (font (size 1.27 1.27)) (justify right))) (pin "ISENSE" output (at 200.66 58.419999999999995 0) (uuid "5e89f6d9-c979-4ab3-bdd1-6c1a596c6d75") (effects (font (size 1.27 1.27)) (justify right))) (pin "ISENSE_REF" output (at 200.66 63.5 0) (uuid "88889259-f4f7-47a1-984c-3c924dbb5bab") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "6")))))
+(sheet (at 162.56 116.84) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82") (property "Sheetname" "protection" (at 162.56 116.1284 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "protection.kicad_sch" (at 162.56 158.0646 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "VOUT" passive (at 162.56 124.46000000000001 180) (uuid "b6e18463-8218-4fba-9a85-09cec8ff9003") (effects (font (size 1.27 1.27)) (justify left))) (pin "ISENSE" input (at 162.56 129.54000000000002 180) (uuid "1775392b-198c-4e1a-aa16-dbff914d099a") (effects (font (size 1.27 1.27)) (justify left))) (pin "ISENSE_REF" input (at 162.56 134.62 180) (uuid "fa0b0a95-aa01-4d54-aad4-188015fa87e0") (effects (font (size 1.27 1.27)) (justify left))) (pin "VC" bidirectional (at 162.56 139.70000000000002 180) (uuid "85137d8e-852f-46ad-96db-7b3f683826c0") (effects (font (size 1.27 1.27)) (justify left))) (pin "VREF" input (at 162.56 144.78 180) (uuid "24747060-76c8-45e8-bda8-a60d3105318a") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "7")))))
+(sheet (at 233.68 45.72) (size 38.1 40.64) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93") (property "Sheetname" "output" (at 233.68 45.0084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "output.kicad_sch" (at 233.68 86.9446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "VOUT" input (at 233.68 53.339999999999996 180) (uuid "8d538be9-a9ff-4e72-8a35-5ff913d053aa") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e" (page "8")))))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no))

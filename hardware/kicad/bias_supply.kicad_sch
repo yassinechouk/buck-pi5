@@ -1,0 +1,587 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "b8e3dafa-2a4c-4d9b-8f6e-7c3a9b2d4e81") (paper "A4") (title_block (title "Bias supply: Vin -> +5 V") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(lib_symbols
+(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "pi5_buck:TPS7B6950" (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "U" (at -7.62 6.35 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TPS7B6950" (at 1.27 6.35 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.ti.com/lit/gpn/tps7b69" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "5 V 150 mA LDO, 4-40 V input (45 V transient), 15 uA IQ, stable with 2.2-100 uF ceramic, SOT-223" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "MPN" "TPS7B6950QDCYRQ1" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Texas Instruments" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "ldo regulator 5v 40v" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "SOT?223*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "TPS7B6950_0_1" (rectangle (start -7.62 -5.08) (end 7.62 5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "TPS7B6950_1_1"  (pin power_in line (at -10.16 2.54 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_out line (at 10.16 2.54 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:TestPoint" (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "TP" (at 1.524 1.524 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TestPoint" (at 1.524 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Test point, 1.5 mm SMD pad" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "test point" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "TestPoint*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "TestPoint_0_1" (circle (center 0 0) (radius 0.762) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "TestPoint_1_1"  (pin passive line (at 0 -2.54 90) (length 1.524) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "pi5_buck:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#FLG" (at 0 1.905 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol telling ERC where power comes from (connector, battery)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "flag power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "PWR_FLAG_1_1"  (pin power_out line (at 0 0 90) (length 0) (name "pwr" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+)
+(symbol (lib_id "pi5_buck:TPS7B6950") (at 101.6 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7531d361-c37a-5a6c-a6e6-6d597418dbc8") (property "Reference" "U501" (at 93.98 71.12 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TPS7B6950" (at 102.87 71.12 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 101.6 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.ti.com/lit/gpn/tps7b69" (at 101.6 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "5 V 150 mA LDO, 4-40 V input (45 V transient), 15 uA IQ, stable with 2.2-100 uF ceramic, SOT-223" (at 101.6 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "TPS7B6950QDCYRQ1" (at 101.6 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Texas Instruments" (at 101.6 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "d3e1c302-2e8e-552f-8d39-6d135aec5480")) (pin "3" (uuid "6de51116-dd52-58dc-91a9-08adced22fe8")) (pin "2" (uuid "461b0881-0eb9-52f1-8dd5-f445c3db7472")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "U501") (unit 1)))))
+(hierarchical_label "VIN" (shape input) (at 40.64 76.2 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c58bd5d6-31cd-4328-9614-7614d236f3e3"))
+(wire (pts (xy 40.64 76.2) (xy 60.96 76.2)) (stroke (width 0) (type default)) (uuid "aed38c04-561d-423b-b5bf-ffa77b08f21f"))
+(wire (pts (xy 60.96 76.2) (xy 73.66 76.2)) (stroke (width 0) (type default)) (uuid "28449e07-8a6f-48eb-895f-f8a49a00413b"))
+(wire (pts (xy 73.66 76.2) (xy 91.44 76.2)) (stroke (width 0) (type default)) (uuid "9d84ce1e-82ac-4157-86c1-cadeb2ba6c83"))
+(junction (at 60.96 76.2) (diameter 0) (color 0 0 0 0) (uuid "2db492ed-f9fc-4e25-bc2b-93379dc258f2"))
+(junction (at 73.66 76.2) (diameter 0) (color 0 0 0 0) (uuid "995e99a4-7d3a-40ed-b2b4-f5a8478a4562"))
+(symbol (lib_id "Device:C") (at 60.96 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "664f6706-c0e9-5898-963e-786e777a989b") (property "Reference" "C501" (at 63.5 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1u 50V" (at 63.5 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 60.96 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 60.96 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "LDO input, X7R 50 V 0805" (at 60.96 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "199c9df7-387c-5da1-b32a-3cdea0bfde77")) (pin "2" (uuid "93517e39-2756-5197-ad57-037432e556d8")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "C501") (unit 1)))))
+(symbol (lib_id "Device:C") (at 73.66 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5f8e7d4f-bdff-535d-883b-bcb54fbe7832") (property "Reference" "C502" (at 76.2 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n 50V" (at 76.2 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 73.66 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 73.66 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "X7R 50 V 0603" (at 73.66 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1667ca29-d027-5d07-9ca7-8420a3ba59d6")) (pin "2" (uuid "0ffa4169-7b5e-59e7-8039-dba11ff91ae0")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "C502") (unit 1)))))
+(symbol (lib_id "power:GND") (at 60.96 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "a47f5b46-4617-5662-a238-f0ad208864a0") (property "Reference" "#PWR501" (at 60.96 90.17 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 60.96 87.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 60.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 60.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 60.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "9b708600-0549-594c-a447-4703b77beda1")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR501") (unit 1)))))
+(symbol (lib_id "power:GND") (at 73.66 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "8f479412-104b-5be7-9077-ac8d9014e257") (property "Reference" "#PWR502" (at 73.66 90.17 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 73.66 87.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 73.66 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 73.66 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 73.66 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1f9b25d8-8c74-5807-a8e5-13f0fe2638f6")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR502") (unit 1)))))
+(symbol (lib_id "power:GND") (at 101.6 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "7603c6c3-3b5f-5823-8015-1f4f719eba57") (property "Reference" "#PWR503" (at 101.6 92.71 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 101.6 90.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 101.6 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 101.6 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 101.6 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e52d3c5f-a635-5f8b-b5de-7c62d9407ff5")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR503") (unit 1)))))
+(wire (pts (xy 111.76 76.2) (xy 124.46 76.2)) (stroke (width 0) (type default)) (uuid "5c2c7d53-894d-4f84-a801-020e721d203d"))
+(wire (pts (xy 124.46 76.2) (xy 137.16 76.2)) (stroke (width 0) (type default)) (uuid "9b39b0b0-e3bb-4e51-b1a8-a91874f8376e"))
+(wire (pts (xy 137.16 76.2) (xy 144.78 76.2)) (stroke (width 0) (type default)) (uuid "6d0a8c17-c3f2-4424-95cb-60b567ba6fcf"))
+(wire (pts (xy 144.78 76.2) (xy 152.4 76.2)) (stroke (width 0) (type default)) (uuid "7142df52-fdc7-49d3-9255-28b1210c6416"))
+(junction (at 124.46 76.2) (diameter 0) (color 0 0 0 0) (uuid "9e7dab3c-0328-4b1e-9137-0f6186169d41"))
+(junction (at 137.16 76.2) (diameter 0) (color 0 0 0 0) (uuid "2498f065-8457-4b54-8d5a-05b1b7875eb1"))
+(junction (at 144.78 76.2) (diameter 0) (color 0 0 0 0) (uuid "2106f69d-85d5-49c8-9fad-94c1e85f3640"))
+(symbol (lib_id "Device:C") (at 124.46 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4498949d-b2e1-5f3c-8ccd-55dbff3e1aaf") (property "Reference" "C503" (at 127 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10u 16V" (at 127 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 124.46 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 124.46 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "LDO output, X7R 16 V 0805 (datasheet: 2.2-100 uF)" (at 124.46 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f75ccae6-78fd-527c-b4de-17bffa577edb")) (pin "2" (uuid "1c66c214-e9cf-5613-8654-92bad4a3c2e4")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "C503") (unit 1)))))
+(symbol (lib_id "Device:C") (at 137.16 80.01 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "66dbd328-96ce-5c4f-b768-1ea8616e285c") (property "Reference" "C504" (at 139.7 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 139.7 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 137.16 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 137.16 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 137.16 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "bf34f27a-d047-5397-9b21-767ee76e7665")) (pin "2" (uuid "0495c964-847a-5e99-90ff-e891181268e8")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "C504") (unit 1)))))
+(symbol (lib_id "power:GND") (at 124.46 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "7f4c3594-be4c-59e4-82c0-740de3d96034") (property "Reference" "#PWR504" (at 124.46 90.17 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 124.46 87.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 124.46 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 124.46 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 124.46 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "bb448407-7d1d-593e-8d4b-e24071c5274c")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR504") (unit 1)))))
+(symbol (lib_id "power:GND") (at 137.16 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "30639e3a-2d3f-54e9-b472-4c5de2b4d683") (property "Reference" "#PWR505" (at 137.16 90.17 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 137.16 87.63 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 137.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 137.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 137.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "72896926-8488-5b0b-a318-bb4779232370")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR505") (unit 1)))))
+(symbol (lib_id "pi5_buck:TestPoint") (at 144.78 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ecf38fc7-0380-5416-8a17-ec2c1165352f") (property "Reference" "TP501" (at 146.304 72.136 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "+5V" (at 146.304 74.422 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 144.78 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 144.78 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Test point, 1.5 mm SMD pad" (at 144.78 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c8c1d269-090e-5600-ad70-bf907a12c986")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "TP501") (unit 1)))))
+(symbol (lib_id "power:+5V") (at 152.4 76.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "c10a1606-1036-5d39-99ca-c97b840680ce") (property "Reference" "#PWR506" (at 152.4 80.01 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "+5V" (at 152.4 72.644 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"+5V\"" (at 152.4 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "9c295acb-d0a3-514e-9728-60781053c158")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR506") (unit 1)))))
+(wire (pts (xy 167.64 86.36) (xy 167.64 91.44)) (stroke (width 0) (type default)) (uuid "f5c8a13d-31bd-4841-8b44-211dfaca6bf5"))
+(symbol (lib_id "pi5_buck:PWR_FLAG") (at 167.64 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "cbafb12f-6b92-52b7-85d6-62153c24fbbf") (property "Reference" "#FLG507" (at 167.64 88.265 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 167.64 82.55 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 167.64 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 167.64 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol telling ERC where power comes from (connector, battery)" (at 167.64 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1d6cebb3-4303-52f7-b488-3ad8727f4842")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#FLG507") (unit 1)))))
+(symbol (lib_id "power:GND") (at 167.64 91.44 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "406642c5-96d8-573a-a40c-f78ee29215b1") (property "Reference" "#PWR508" (at 167.64 97.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 167.64 95.25 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 167.64 91.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 167.64 91.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 167.64 91.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3fdd56eb-d079-5504-9126-75426b849fcb")) (instances (project "analog-buck-pi5" (path "/0e460384-3a92-48be-8fd9-fa1fa6b98f9e/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71" (reference "#PWR508") (unit 1)))))
+(text "BIAS SUPPLY - one 5 V rail for the driver, the control and the protection" (exclude_from_sim no) (at 25.4 45.72 0) (effects (font (size 1.778 1.778) (bold yes)) (justify left top)) (uuid "d784bbe1-cdea-4c92-bbf0-1deb3f98d608"))
+(text "U501 TPS7B6950: 4-40 V input (45 V transient), 150 mA. The load is about 15 mA:\nTPS28225 gate charge 4.6 nC x 100 kHz = 0.5 mA, two TL431 at 2.5 mA, op-amps, comparators, LEDs.\nWorst case dissipation: (26 V - 5 V) x 15 mA = 0.32 W, about +20 C on a SOT-223 with copper.\nDropout 450 mV typ at 100 mA: the 5 V rail is valid down to Vin = 5.5 V, below the 2S minimum (7 V).\nPWR_FLAG on GND: GND is fed through R103 from the battery, ERC needs to be told so." (exclude_from_sim no) (at 25.4 104.14 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d7586c01-356e-40ad-ab66-efe513b86e58"))
+
+(embedded_fonts no))

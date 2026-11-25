@@ -1,70 +1,29 @@
 # Hardware (KiCad)
 
-Schematic and PCB for the analog buck converter. Status: power stage, gate
-drive and control sheets done; input protection, bias supply, protections and
-output are next. The circuit itself is validated in LTspice only (see
-`../simulation/`). Design notes: [`../docs/07_hardware_design.md`](../docs/07_hardware_design.md).
+Schematic and PCB for the analog buck converter. The circuit is validated in LTspice
+(see `../simulation/`); the board has not been built yet.
 
-## Layout
+- Schematic notes: [`../docs/07_hardware_design.md`](../docs/07_hardware_design.md)
+- PCB notes: [`../docs/08_pcb_design.md`](../docs/08_pcb_design.md)
 
 ```
 hardware/
-  README.md                      this file
-  kicad/
-    analog-buck-pi5.kicad_pro    project
-    analog-buck-pi5.kicad_sch    root sheet + one sub-sheet per block
-    power_stage.kicad_sch        power stage (done)
-    gate_drive.kicad_sch         gate driver (done)
-    control.kicad_sch            reference, error amplifier, oscillator, PWM (done)
-    analog-buck-pi5.kicad_pcb    board (empty)
-    lib/pi5_buck.kicad_sym       project symbols (parts not in the KiCad library)
-    sym-lib-table                registers the project symbol library
-    analog-buck-pi5.kibot.yaml   ERC/DRC and output generation (template, not run yet)
-    .gitignore                   KiCad backups, caches and generated outputs
-  bom/analog-buck-pi5_bom.csv    bill of materials
+  kicad/        KiCad 10 project: 8 schematic sheets + 4-layer board (see kicad/README.md)
+  fab/          Gerbers + drill files (gerbers/ and analog-buck-pi5_gerbers.zip), pick-and-place CSV
+  bom/          bill of materials with manufacturer part numbers (93 parts)
+  tools/        scripts that generate the schematic and the board (see tools/README.md)
 ```
 
-## Planned schematic sheets
+## Ordering a prototype
 
-One sheet per block, so each can be reviewed on its own:
+1. Open the project in KiCad 10, run *Update PCB from Schematic*, fill the zones (`B`) and run DRC.
+2. Regenerate the Gerbers, drill files and position file from KiCad 10 (`File → Fabrication Outputs`). The files in `fab/` come from the KiCad 7 command-line tool.
+3. Order: 4 layers, 1.6 mm, 1 oz outer copper, ENIG, any mask colour. Minimum track/space 0.15 mm, minimum drill 0.3 mm.
+4. Parts are on the top side only. Check the footprints listed in `../docs/08_pcb_design.md` against their datasheets first.
 
-| Sheet | Contents |
-|---|---|
-| `input_protection` | fuse, reverse-polarity PMOS (M2 + Zener) |
-| `bias_supply` | linear regulator Vin → +5V, shared by the control circuitry and the gate driver |
-| `gate_drive` | TPS28225 (internal bootstrap diode), bootstrap capacitor, gate resistor, EN/PG pull-up |
-| `power_stage` | Q101, D101, L101, input/output capacitors, snubber, Kelvin shunt R103, TVS (done) |
-| `control` | TL431 reference, soft-start, type III error amplifier, triangle oscillator, duty clamp, PWM comparator (done) |
-| `protection` | latched OVP, SCR crowbar, latched current limit |
-| `output` | USB-C source connector |
+## Bring-up order
 
-## Tools
-
-| Tool | Purpose | Where |
-|---|---|---|
-| KiCad (symbol/footprint libraries) | draw the design | kicad.org |
-| KiBot | scripted ERC/DRC, BOM, Gerbers, docs; can also run in CI | `pip install kibot` or its GitHub Action |
-| InteractiveHtmlBom | interactive BOM page for hand assembly | KiCad Plugin and Content Manager, or GitHub |
-| PcbDraw | 2D board images for the README | `pip install pcbdraw` |
-| KiKit | panelization (only if ordering several boards) | `pip install kikit` |
-
-Install the KiCad plugins from inside KiCad: `Tools > Plugin and Content
-Manager`, then search for the name. If a plugin is not listed there, install
-it from its GitHub page. KiBot calls InteractiveHtmlBom and PcbDraw itself,
-so they must be installed where KiBot runs.
-
-## Working order
-
-1. Create the project and the sheets above; place symbols and wire them.
-2. Assign a footprint to every symbol. Fix part numbers in the BOM first.
-3. ERC clean (zero errors) before moving to the board.
-4. Layout: smallest possible Vin - M1 - D1 - C2 loop, solid ground plane,
-   Kelvin connection on the shunt, analog section away from the switch node.
-5. DRC clean, then run KiBot, then check the outputs by eye in a Gerber viewer.
-6. Commit the KiCad files.
-
-## Generated outputs
-
-`fabrication/` and `output/` are ignored by git. Commit only what you want to
-show in the README (for example the board render and the schematic PDF under
-`docs/hardware/`).
+1. Without Q101's gate driven (R202 not fitted): power from a current-limited bench supply at 7 V. Check +5 V, VREF 2.495 V, the 100 kHz triangle (1–4 V) and the PWM output.
+2. Fit R202, keep the supply current-limited, load 0.5 A, check VOUT = 5.17 V and the SW node edges (snubber, ringing).
+3. Step the load up to 5 A at 7 V and 26 V; measure efficiency and temperatures.
+4. Test each protection on a dummy load, never with the Raspberry Pi 5 attached: OVP (raise VOUT through the feedback divider), current limit, reverse battery.
