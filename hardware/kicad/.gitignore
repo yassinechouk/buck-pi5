@@ -16,15 +16,15 @@ fp-info-cache
 *-cache.dcm
 *.kicad_sch.lck
 
-# Generated outputs (rebuilt by KiBot / CI)
+# Generated outputs
 fabrication/
 output/
 *.zip
 
 # Keep: *.kicad_pro, *.kicad_sch, *.kicad_pcb, *.kicad_sym, *.pretty/,
-#       sym-lib-table, fp-lib-table, *.kibot.yaml
+#       sym-lib-table, fp-lib-table
 
-# Local plot exports (committed copies live in docs/hardware/)
+# Local plot exports (the committed schematic PDF lives in docs/hardware/)
 plots/
 
 # Local backups made while editing

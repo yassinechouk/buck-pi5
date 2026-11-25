@@ -15,7 +15,6 @@ KiCad 10 project for the converter. Open `analog-buck-pi5.kicad_pro`.
 | `analog-buck-pi5.kicad_pcb` | 4-layer board, 100 × 60 mm, routed, zones filled |
 | `lib/pi5_buck.kicad_sym` | project symbols, manufacturer pin numbering, KiCad standard footprints |
 | `sym-lib-table` | registers `lib/pi5_buck.kicad_sym` for this project |
-| `analog-buck-pi5.kibot.yaml` | KiBot outputs (template, not run yet) |
 
 Reference designators are numbered per sheet: 1xx power stage, 2xx gate drive, 3xx control, 4xx input protection, 5xx bias supply, 6xx protection, 7xx output.
 

@@ -2,7 +2,7 @@
 
 This chapter turns the LTspice model into a schematic with real, orderable parts. It records why each part was chosen, the numbers that justify it, and every place where the hardware differs from the simulated circuit.
 
-KiCad 10 project: [`hardware/kicad/`](../hardware/kicad/). The PDF [`docs/hardware/schematic.pdf`](hardware/schematic.pdf) and the `docs/hardware/sch_*.svg` images are plotted from KiCad 10 and show all eight sheets.
+KiCad 10 project: [`hardware/kicad/`](../hardware/kicad/). The PDF [`docs/hardware/schematic.pdf`](hardware/schematic.pdf) is plotted from KiCad 10 and shows all eight sheets.
 PCB: [08_pcb_design.md](08_pcb_design.md).
 Bill of materials: [`hardware/bom/analog-buck-pi5_bom.csv`](../hardware/bom/analog-buck-pi5_bom.csv).
 
