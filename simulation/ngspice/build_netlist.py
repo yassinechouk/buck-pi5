@@ -1,4 +1,4 @@
-"""Turn the KiCad design (hardware/tools/design.json) into an ngspice netlist.
+"""Turn the KiCad design (design.json, next to this file) into an ngspice netlist.
 
 Every part on the schematic becomes a SPICE element, connected by the
 schematic's own net names and pin numbers. Nothing is redrawn by hand: if a
@@ -12,7 +12,7 @@ import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-DESIGN = os.path.join(ROOT, 'hardware', 'tools', 'design.json')
+DESIGN = os.path.join(HERE, 'design.json')
 
 # Ceramic capacitors lose capacitance under DC bias. Effective values at the
 # working voltage (X7R, typical manufacturer DC-bias curves), and ESR / ESL.
@@ -58,7 +58,7 @@ def build(path_out=os.path.join(HERE, 'board.cir'), hot_loop_nh=3.0, overrides=N
             pin[(ref, num)] = node(net)
     P = lambda ref, n: pin.get((ref, n), f'nc_{ref.lower()}_{n}')
 
-    out = ['* analog-buck-pi5 board netlist, generated from hardware/tools/design.json',
+    out = ['* analog-buck-pi5 board netlist, generated from simulation/ngspice/design.json',
            '* by simulation/ngspice/build_netlist.py - do not edit by hand', '']
     notes = []
     for ref, part in sorted(d['parts'].items()):
@@ -142,6 +142,6 @@ def build(path_out=os.path.join(HERE, 'board.cir'), hot_loop_nh=3.0, overrides=N
 
 
 if __name__ == '__main__':
-    pins = build()
+    pins = build(hot_loop_nh=0)
     print('wrote', os.path.join(HERE, 'board.cir'))
     print('fuse:', pins[('F401', '1')], pins[('F401', '2')], ' battery:', pins[('J401', '1')], pins[('J401', '2')])

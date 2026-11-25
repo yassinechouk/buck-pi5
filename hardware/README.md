@@ -11,7 +11,6 @@ hardware/
   kicad/        KiCad 10 project: 8 schematic sheets + 4-layer board (see kicad/README.md)
   fab/          Gerbers + drill files (gerbers/ and analog-buck-pi5_gerbers.zip), pick-and-place CSV
   bom/          bill of materials with manufacturer part numbers (93 parts)
-  tools/        scripts that generate the schematic and the board (see tools/README.md)
 ```
 
 ## Ordering a prototype

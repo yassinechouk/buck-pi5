@@ -1,4 +1,4 @@
-* analog-buck-pi5 board netlist, generated from hardware/tools/design.json
+* analog-buck-pi5 board netlist, generated from simulation/ngspice/design.json
 * by simulation/ngspice/build_netlist.py - do not edit by hand
 
 * Ceramic and polymer capacitor values used:

@@ -1,0 +1,1701 @@
+{
+ "nets": {
+  "+5V": [
+   "C202.1",
+   "C306.1",
+   "C307.1",
+   "C503.1",
+   "C504.1",
+   "C603.1",
+   "C604.1",
+   "D602.1",
+   "R201.1",
+   "R301.1",
+   "R308.2",
+   "R604.1",
+   "TP501.1",
+   "U201.6",
+   "U301.8",
+   "U302.8",
+   "U501.3",
+   "U601.8",
+   "U602.8"
+  ],
+  "/GATE": [
+   "Q101.4",
+   "R101.1",
+   "R202.2"
+  ],
+  "/ISENSE": [
+   "R103.2",
+   "R601.1"
+  ],
+  "/ISENSE_REF": [
+   "C601.2",
+   "R103.3",
+   "U601.3"
+  ],
+  "/PWM": [
+   "U201.3",
+   "U302.7"
+  ],
+  "/SW": [
+   "C201.2",
+   "D101.3",
+   "L101.1",
+   "Q101.1",
+   "Q101.2",
+   "Q101.3",
+   "R101.2",
+   "R102.1",
+   "U201.8"
+  ],
+  "/VC": [
+   "D301.2",
+   "Q601.3",
+   "Q604.3",
+   "R307.2",
+   "U302.5"
+  ],
+  "/VIN": [
+   "#FLG401.1",
+   "C101.1",
+   "C102.1",
+   "C103.1",
+   "C104.1",
+   "C105.1",
+   "C106.1",
+   "C501.1",
+   "C502.1",
+   "D401.3",
+   "D402.1",
+   "Q101.5",
+   "Q401.3",
+   "TP401.1",
+   "U501.1"
+  ],
+  "/VIN_RTN": [
+   "C101.2",
+   "C102.2",
+   "C103.2",
+   "C104.2",
+   "C105.2",
+   "C106.2",
+   "D402.2",
+   "J401.2",
+   "R103.1",
+   "R401.2",
+   "TP402.1"
+  ],
+  "/VOUT": [
+   "C108.1",
+   "C109.1",
+   "C110.1",
+   "C111.1",
+   "D102.1",
+   "J701.A4",
+   "J701.A9",
+   "J701.B4",
+   "J701.B9",
+   "L101.2",
+   "Q602.3",
+   "Q603.2",
+   "R303.1",
+   "R306.1",
+   "R605.1",
+   "R701.1",
+   "R702.1",
+   "R703.1",
+   "TP701.1"
+  ],
+  "/VREF": [
+   "R301.2",
+   "R302.1",
+   "R611.1",
+   "U301.5",
+   "U302.2",
+   "U303.1",
+   "U303.2"
+  ],
+  "/control/SS": [
+   "C301.1",
+   "R302.2",
+   "U301.3"
+  ],
+  "/control/TRI": [
+   "C305.2",
+   "R310.1",
+   "U301.7",
+   "U302.6"
+  ],
+  "/protection/IAMP": [
+   "R603.2",
+   "R613.1",
+   "TP601.1",
+   "U601.1"
+  ],
+  "/protection/OC": [
+   "D603.2",
+   "D604.2",
+   "Q604.1",
+   "U602.7"
+  ],
+  "/protection/OVP": [
+   "D601.2",
+   "D604.1",
+   "Q601.1",
+   "R608.1",
+   "U602.1"
+  ],
+  "/protection/VREF2": [
+   "R604.2",
+   "U602.2",
+   "U603.1",
+   "U603.2"
+  ],
+  "GND": [
+   "#FLG507.1",
+   "C107.2",
+   "C108.2",
+   "C109.2",
+   "C110.2",
+   "C111.2",
+   "C202.2",
+   "C301.2",
+   "C306.2",
+   "C307.2",
+   "C501.2",
+   "C502.2",
+   "C503.2",
+   "C504.2",
+   "C602.2",
+   "C603.2",
+   "C604.2",
+   "D101.1",
+   "D101.2",
+   "D102.2",
+   "D605.1",
+   "D701.1",
+   "H1.1",
+   "H2.1",
+   "H3.1",
+   "H4.1",
+   "J701.A1",
+   "J701.A12",
+   "J701.B1",
+   "J701.B12",
+   "J701.SH",
+   "Q601.2",
+   "Q603.1",
+   "Q604.2",
+   "R103.4",
+   "R304.2",
+   "R309.2",
+   "R606.2",
+   "R610.2",
+   "R612.2",
+   "TP702.1",
+   "U201.4",
+   "U301.4",
+   "U302.4",
+   "U303.3",
+   "U501.2",
+   "U601.4",
+   "U601.5",
+   "U602.4",
+   "U603.3"
+  ],
+  "Net-(C107-Pad1)": [
+   "C107.1",
+   "R102.2"
+  ],
+  "Net-(C201-Pad1)": [
+   "C201.1",
+   "U201.2"
+  ],
+  "Net-(C302-Pad1)": [
+   "C302.1",
+   "R305.2"
+  ],
+  "Net-(C302-Pad2)": [
+   "C302.2",
+   "C303.2",
+   "R307.1",
+   "U301.1"
+  ],
+  "Net-(C303-Pad1)": [
+   "C303.1",
+   "C304.2",
+   "R303.2",
+   "R304.1",
+   "R305.1",
+   "U301.2"
+  ],
+  "Net-(C304-Pad1)": [
+   "C304.1",
+   "R306.2"
+  ],
+  "Net-(C305-Pad1)": [
+   "C305.1",
+   "R312.2",
+   "U301.6"
+  ],
+  "Net-(C601-Pad1)": [
+   "C601.1",
+   "R601.2",
+   "R602.1"
+  ],
+  "Net-(C602-Pad1)": [
+   "C602.1",
+   "D602.2",
+   "R605.2",
+   "R606.1",
+   "R607.1",
+   "U602.3"
+  ],
+  "Net-(D301-Pad1)": [
+   "D301.1",
+   "R308.1",
+   "R309.1"
+  ],
+  "Net-(D401-Pad1)": [
+   "D401.1",
+   "Q401.1",
+   "R401.1"
+  ],
+  "Net-(D601-Pad1)": [
+   "D601.1",
+   "R607.2"
+  ],
+  "Net-(D603-Pad1)": [
+   "D603.1",
+   "R614.2"
+  ],
+  "Net-(D604-Pad3)": [
+   "D604.3",
+   "R615.1"
+  ],
+  "Net-(D605-Pad2)": [
+   "D605.2",
+   "R615.2"
+  ],
+  "Net-(D701-Pad2)": [
+   "D701.2",
+   "R703.2"
+  ],
+  "Net-(F401-Pad1)": [
+   "F401.1",
+   "J401.1"
+  ],
+  "Net-(F401-Pad2)": [
+   "F401.2",
+   "Q401.2"
+  ],
+  "Net-(J701-PadA10)": [
+   "J701.A10"
+  ],
+  "Net-(J701-PadA11)": [
+   "J701.A11"
+  ],
+  "Net-(J701-PadA2)": [
+   "J701.A2"
+  ],
+  "Net-(J701-PadA3)": [
+   "J701.A3"
+  ],
+  "Net-(J701-PadA5)": [
+   "J701.A5",
+   "R701.2"
+  ],
+  "Net-(J701-PadA6)": [
+   "J701.A6"
+  ],
+  "Net-(J701-PadA7)": [
+   "J701.A7"
+  ],
+  "Net-(J701-PadA8)": [
+   "J701.A8"
+  ],
+  "Net-(J701-PadB10)": [
+   "J701.B10"
+  ],
+  "Net-(J701-PadB11)": [
+   "J701.B11"
+  ],
+  "Net-(J701-PadB2)": [
+   "J701.B2"
+  ],
+  "Net-(J701-PadB3)": [
+   "J701.B3"
+  ],
+  "Net-(J701-PadB5)": [
+   "J701.B5",
+   "R702.2"
+  ],
+  "Net-(J701-PadB6)": [
+   "J701.B6"
+  ],
+  "Net-(J701-PadB7)": [
+   "J701.B7"
+  ],
+  "Net-(J701-PadB8)": [
+   "J701.B8"
+  ],
+  "Net-(Q602-Pad1)": [
+   "Q602.1",
+   "R608.2"
+  ],
+  "Net-(Q602-Pad2)": [
+   "Q602.2",
+   "R609.1"
+  ],
+  "Net-(Q603-Pad3)": [
+   "Q603.3",
+   "R609.2",
+   "R610.1"
+  ],
+  "Net-(R201-Pad2)": [
+   "R201.2",
+   "U201.7"
+  ],
+  "Net-(R202-Pad1)": [
+   "R202.1",
+   "U201.1"
+  ],
+  "Net-(R310-Pad2)": [
+   "R310.2",
+   "R311.1",
+   "U302.3"
+  ],
+  "Net-(R311-Pad2)": [
+   "R311.2",
+   "R312.1",
+   "U302.1"
+  ],
+  "Net-(R602-Pad2)": [
+   "R602.2",
+   "R603.1",
+   "U601.2"
+  ],
+  "Net-(R611-Pad2)": [
+   "R611.2",
+   "R612.1",
+   "U602.6"
+  ],
+  "Net-(R613-Pad2)": [
+   "R613.2",
+   "R614.1",
+   "U602.5"
+  ],
+  "Net-(U201-Pad5)": [
+   "U201.5"
+  ],
+  "Net-(U601-Pad6)": [
+   "U601.6",
+   "U601.7"
+  ]
+ },
+ "parts": {
+  "J401": {
+   "lib": "pi5_buck:XT60PW-M",
+   "value": "XT60PW-M",
+   "uuid": "094a53d3-1621-52d4-9e88-d4cde5ee47db",
+   "in_bom": true,
+   "footprint": "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+   "fields": {
+    "MPN": "XT60PW-M",
+    "Manufacturer": "AMASS"
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/094a53d3-1621-52d4-9e88-d4cde5ee47db"
+  },
+  "F401": {
+   "lib": "pi5_buck:Fuse_0453010",
+   "value": "10A",
+   "uuid": "ed5d857c-326c-5077-90bf-188330cc8c57",
+   "in_bom": true,
+   "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+   "fields": {
+    "MPN": "0453010.MR",
+    "Manufacturer": "Littelfuse"
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/ed5d857c-326c-5077-90bf-188330cc8c57"
+  },
+  "Q401": {
+   "lib": "pi5_buck:DMP4015SK3",
+   "value": "DMP4015SK3",
+   "uuid": "0e13f4fa-c934-5b25-b4e3-6456544304eb",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:TO-252-2",
+   "fields": {
+    "MPN": "DMP4015SK3-13",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/0e13f4fa-c934-5b25-b4e3-6456544304eb"
+  },
+  "D401": {
+   "lib": "pi5_buck:BZX84C12",
+   "value": "BZX84C12",
+   "uuid": "60e90afe-e4d7-5fda-88a6-5dfea4c890e2",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "BZX84C12-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/60e90afe-e4d7-5fda-88a6-5dfea4c890e2"
+  },
+  "R401": {
+   "lib": "Device:R",
+   "value": "47k",
+   "uuid": "6089be1b-1bbd-5e6f-a611-22b59d412df5",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Gate pull-down to battery negative: turns Q401 on"
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/6089be1b-1bbd-5e6f-a611-22b59d412df5"
+  },
+  "D402": {
+   "lib": "pi5_buck:SMBJ28A",
+   "value": "SMBJ28A",
+   "uuid": "7720ca17-691d-581c-8d34-de0ae88d5293",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SMB",
+   "fields": {
+    "MPN": "SMBJ28A",
+    "Manufacturer": "Littelfuse"
+   },
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/7720ca17-691d-581c-8d34-de0ae88d5293"
+  },
+  "TP401": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "VIN",
+   "uuid": "7bc48cce-9e69-5ae0-9a63-34f790e3f03a",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/7bc48cce-9e69-5ae0-9a63-34f790e3f03a"
+  },
+  "TP402": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "VIN_RTN",
+   "uuid": "3def13c3-5224-5bd6-9c3c-bfa2029acc21",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "input_protection",
+   "path": "/5b0e7d21-8c34-4f6a-a1d2-7e9b3c4f5a60/3def13c3-5224-5bd6-9c3c-bfa2029acc21"
+  },
+  "U501": {
+   "lib": "pi5_buck:TPS7B6950",
+   "value": "TPS7B6950",
+   "uuid": "7531d361-c37a-5a6c-a6e6-6d597418dbc8",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+   "fields": {
+    "MPN": "TPS7B6950QDCYRQ1",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/7531d361-c37a-5a6c-a6e6-6d597418dbc8"
+  },
+  "C501": {
+   "lib": "Device:C",
+   "value": "1u 50V",
+   "uuid": "664f6706-c0e9-5898-963e-786e777a989b",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "fields": {
+    "Description": "LDO input, X7R 50 V 0805"
+   },
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/664f6706-c0e9-5898-963e-786e777a989b"
+  },
+  "C502": {
+   "lib": "Device:C",
+   "value": "100n 50V",
+   "uuid": "5f8e7d4f-bdff-535d-883b-bcb54fbe7832",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "X7R 50 V 0603"
+   },
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/5f8e7d4f-bdff-535d-883b-bcb54fbe7832"
+  },
+  "C503": {
+   "lib": "Device:C",
+   "value": "10u 16V",
+   "uuid": "4498949d-b2e1-5f3c-8ccd-55dbff3e1aaf",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "fields": {
+    "Description": "LDO output, X7R 16 V 0805 (datasheet: 2.2-100 uF)"
+   },
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/4498949d-b2e1-5f3c-8ccd-55dbff3e1aaf"
+  },
+  "C504": {
+   "lib": "Device:C",
+   "value": "100n",
+   "uuid": "66dbd328-96ce-5c4f-b768-1ea8616e285c",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/66dbd328-96ce-5c4f-b768-1ea8616e285c"
+  },
+  "TP501": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "+5V",
+   "uuid": "ecf38fc7-0380-5416-8a17-ec2c1165352f",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "bias_supply",
+   "path": "/6c1f8e32-9d45-4a7b-b2e3-8f0c4d5a6b71/ecf38fc7-0380-5416-8a17-ec2c1165352f"
+  },
+  "R301": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "ea03f150-0420-5c66-aa15-17d9bf35e48c",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "TL431 bias: 2.5 mA (min 1 mA)"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/ea03f150-0420-5c66-aa15-17d9bf35e48c"
+  },
+  "U303": {
+   "lib": "pi5_buck:TL431LI",
+   "value": "TL431LIB",
+   "uuid": "7a04d64e-a0b6-53bf-a40c-2743d094c281",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "TL431LIBQDBZR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/7a04d64e-a0b6-53bf-a40c-2743d094c281"
+  },
+  "R302": {
+   "lib": "Device:R",
+   "value": "100k",
+   "uuid": "ce55de5f-e9e1-5b17-85cd-5920a721cb5e",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Soft-start (tau = 2.2 ms with C301)"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/ce55de5f-e9e1-5b17-85cd-5920a721cb5e"
+  },
+  "C301": {
+   "lib": "Device:C",
+   "value": "22n",
+   "uuid": "6e501177-5155-5add-9194-8df60aaaa2fb",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/6e501177-5155-5add-9194-8df60aaaa2fb"
+  },
+  "U301": {
+   "lib": "pi5_buck:TLV9062",
+   "value": "TLV9062",
+   "uuid": "d32af0f3-6647-5969-b9a1-77e3720ff48f",
+   "in_bom": true,
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "MPN": "TLV9062IDR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/d32af0f3-6647-5969-b9a1-77e3720ff48f"
+  },
+  "R303": {
+   "lib": "Device:R",
+   "value": "107k 0.1%",
+   "uuid": "13f61298-3d19-5d5b-bc03-b9efab5e59c2",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Setpoint: Vout = Vref x (1 + R303/R304) = 5.16 V"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/13f61298-3d19-5d5b-bc03-b9efab5e59c2"
+  },
+  "R306": {
+   "lib": "Device:R",
+   "value": "3.3k",
+   "uuid": "f4221807-7302-5d50-b382-23277b0a8a70",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/f4221807-7302-5d50-b382-23277b0a8a70"
+  },
+  "C304": {
+   "lib": "Device:C",
+   "value": "1n C0G",
+   "uuid": "ebf6978e-b79c-5c1c-afa5-cace1a580936",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/ebf6978e-b79c-5c1c-afa5-cace1a580936"
+  },
+  "R304": {
+   "lib": "Device:R",
+   "value": "100k 0.1%",
+   "uuid": "7156a957-b0c0-598a-b46c-1227aed74b9f",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/7156a957-b0c0-598a-b46c-1227aed74b9f"
+  },
+  "R305": {
+   "lib": "Device:R",
+   "value": "120k",
+   "uuid": "b2f0bb73-db28-5294-a336-ac255f7d7279",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/b2f0bb73-db28-5294-a336-ac255f7d7279"
+  },
+  "C302": {
+   "lib": "Device:C",
+   "value": "1.8n C0G",
+   "uuid": "59db3809-9d0e-5024-831f-bf509ad01f38",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/59db3809-9d0e-5024-831f-bf509ad01f38"
+  },
+  "C303": {
+   "lib": "Device:C",
+   "value": "22p C0G",
+   "uuid": "e69d7a76-2ae5-52c9-b417-9a218adddf43",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/e69d7a76-2ae5-52c9-b417-9a218adddf43"
+  },
+  "R307": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "e9188ded-73d7-5dd2-afda-661492779a67",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Isolates the op-amp output from the clamp and the protection pull-downs"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/e9188ded-73d7-5dd2-afda-661492779a67"
+  },
+  "U302": {
+   "lib": "pi5_buck:TLV3202",
+   "value": "TLV3202",
+   "uuid": "04238d6d-a4ac-5f90-ba09-5f1867088a1c",
+   "in_bom": true,
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "MPN": "TLV3202AIDR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/04238d6d-a4ac-5f90-ba09-5f1867088a1c"
+  },
+  "D301": {
+   "lib": "pi5_buck:BAT54WS",
+   "value": "BAT54WS",
+   "uuid": "b941e55e-eeee-5854-aada-7b7bd9722ef7",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SOD-323",
+   "fields": {
+    "MPN": "BAT54WS-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/b941e55e-eeee-5854-aada-7b7bd9722ef7"
+  },
+  "R309": {
+   "lib": "Device:R",
+   "value": "3.9k",
+   "uuid": "8fe18a6f-48f5-501c-97f6-1f98ab6ddeec",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/8fe18a6f-48f5-501c-97f6-1f98ab6ddeec"
+  },
+  "R308": {
+   "lib": "Device:R",
+   "value": "1.5k",
+   "uuid": "70b6cfe0-03cd-584c-b65f-6ec3874436cc",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/70b6cfe0-03cd-584c-b65f-6ec3874436cc"
+  },
+  "R310": {
+   "lib": "Device:R",
+   "value": "6.04k",
+   "uuid": "90fadeec-24d5-5e44-b18e-0d7ae36053d0",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/90fadeec-24d5-5e44-b18e-0d7ae36053d0"
+  },
+  "R311": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "bc72cbc6-61c2-58c3-ab6d-4eb99a1cb742",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/bc72cbc6-61c2-58c3-ab6d-4eb99a1cb742"
+  },
+  "R312": {
+   "lib": "Device:R",
+   "value": "4.12k",
+   "uuid": "46d56246-7d7a-57e4-a260-783c27278182",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/46d56246-7d7a-57e4-a260-783c27278182"
+  },
+  "C305": {
+   "lib": "Device:C",
+   "value": "1n C0G",
+   "uuid": "cfdcf0bb-fe1e-58ac-b927-951c4c3c3a76",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/cfdcf0bb-fe1e-58ac-b927-951c4c3c3a76"
+  },
+  "C306": {
+   "lib": "Device:C",
+   "value": "100n",
+   "uuid": "d5d43893-3c53-5379-ad0a-33d748203985",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "Decoupling, next to pin 8"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/d5d43893-3c53-5379-ad0a-33d748203985"
+  },
+  "C307": {
+   "lib": "Device:C",
+   "value": "100n",
+   "uuid": "07f3c547-7d30-5d1b-89a5-32fd8b35f1aa",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "Decoupling, next to pin 8"
+   },
+   "unit": 1,
+   "sheet": "control",
+   "path": "/3f1c2a7e-6b0d-4c55-9a8e-2d7c0b4e91a3/07f3c547-7d30-5d1b-89a5-32fd8b35f1aa"
+  },
+  "U201": {
+   "lib": "pi5_buck:TPS28225",
+   "value": "TPS28225D",
+   "uuid": "6d6ab9ff-5442-5b57-9ef0-aff192df902e",
+   "in_bom": true,
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "MPN": "TPS28225DR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "gate_drive",
+   "path": "/f8365d29-c1f1-47a7-b2ae-9e518d3b556a/6d6ab9ff-5442-5b57-9ef0-aff192df902e"
+  },
+  "C202": {
+   "lib": "Device:C",
+   "value": "1u",
+   "uuid": "74ae61bc-2e96-5956-b45d-da2e8e330a69",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "VDD decoupling, X7R 16 V, next to pin 6"
+   },
+   "unit": 1,
+   "sheet": "gate_drive",
+   "path": "/f8365d29-c1f1-47a7-b2ae-9e518d3b556a/74ae61bc-2e96-5956-b45d-da2e8e330a69"
+  },
+  "R201": {
+   "lib": "Device:R",
+   "value": "100k",
+   "uuid": "898f57f0-f1af-5460-991c-4fec7cf7033f",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "EN/PG pull-up (datasheet: >= 20k)"
+   },
+   "unit": 1,
+   "sheet": "gate_drive",
+   "path": "/f8365d29-c1f1-47a7-b2ae-9e518d3b556a/898f57f0-f1af-5460-991c-4fec7cf7033f"
+  },
+  "C201": {
+   "lib": "Device:C",
+   "value": "220n",
+   "uuid": "c390c18e-69b4-56eb-96ea-529fd09f293c",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "Bootstrap capacitor, X7R 16 V"
+   },
+   "unit": 1,
+   "sheet": "gate_drive",
+   "path": "/f8365d29-c1f1-47a7-b2ae-9e518d3b556a/c390c18e-69b4-56eb-96ea-529fd09f293c"
+  },
+  "R202": {
+   "lib": "Device:R",
+   "value": "22",
+   "uuid": "25314a64-c4e7-50e1-ba7f-2bf9ea9a5e5a",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Gate resistor: 22 Ohm keeps the SW overshoot and BOOT below 33 V (board simulation)"
+   },
+   "unit": 1,
+   "sheet": "gate_drive",
+   "path": "/f8365d29-c1f1-47a7-b2ae-9e518d3b556a/25314a64-c4e7-50e1-ba7f-2bf9ea9a5e5a"
+  },
+  "C101": {
+   "lib": "pi5_buck:CP_EEH-ZA1V101P",
+   "value": "100u 35V",
+   "uuid": "c1ac71e4-5aa6-5aff-a459-caba998784fb",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:CP_Elec_8x10",
+   "fields": {
+    "MPN": "EEH-ZA1V101P",
+    "Manufacturer": "Panasonic"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/c1ac71e4-5aa6-5aff-a459-caba998784fb"
+  },
+  "C102": {
+   "lib": "pi5_buck:CP_EEH-ZA1V101P",
+   "value": "100u 35V",
+   "uuid": "39723f7d-938f-51bc-b827-c8c02dfb9d7c",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:CP_Elec_8x10",
+   "fields": {
+    "MPN": "EEH-ZA1V101P",
+    "Manufacturer": "Panasonic"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/39723f7d-938f-51bc-b827-c8c02dfb9d7c"
+  },
+  "C103": {
+   "lib": "Device:C",
+   "value": "4.7u 50V",
+   "uuid": "a2ef424d-8426-5c88-8e60-ec268abb627f",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "fields": {
+    "Description": "X7R 1210, e.g. GRM32ER71H475KA88L"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/a2ef424d-8426-5c88-8e60-ec268abb627f"
+  },
+  "C104": {
+   "lib": "Device:C",
+   "value": "4.7u 50V",
+   "uuid": "511752b2-adaf-5d6b-ac6e-fcc5212cd1d4",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "fields": {
+    "Description": "X7R 1210, e.g. GRM32ER71H475KA88L"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/511752b2-adaf-5d6b-ac6e-fcc5212cd1d4"
+  },
+  "C105": {
+   "lib": "Device:C",
+   "value": "4.7u 50V",
+   "uuid": "d19f4407-34e0-59ee-9285-24122c176282",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "fields": {
+    "Description": "X7R 1210, e.g. GRM32ER71H475KA88L"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/d19f4407-34e0-59ee-9285-24122c176282"
+  },
+  "C106": {
+   "lib": "Device:C",
+   "value": "100n 50V",
+   "uuid": "9b715995-f06b-5c8b-ab16-762662122df8",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "X7R 0603, closest to Q101 drain"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/9b715995-f06b-5c8b-ab16-762662122df8"
+  },
+  "Q101": {
+   "lib": "pi5_buck:BSC059N04LS6",
+   "value": "BSC059N04LS6",
+   "uuid": "c811e09b-96a6-5a4c-bad0-7acd813bf8d9",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:TDSON-8-1",
+   "fields": {
+    "MPN": "BSC059N04LS6ATMA1",
+    "Manufacturer": "Infineon"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/c811e09b-96a6-5a4c-bad0-7acd813bf8d9"
+  },
+  "R101": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "98f474af-624a-5ad7-8537-ca960ec75c57",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Gate-source pull-down: keeps Q101 off while the driver is unpowered"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/98f474af-624a-5ad7-8537-ca960ec75c57"
+  },
+  "D101": {
+   "lib": "pi5_buck:V10P45",
+   "value": "V10P45",
+   "uuid": "d8ca6016-9114-5f77-9ecb-c09ff94690f9",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:TO-277A",
+   "fields": {
+    "MPN": "V10P45-M3/86A",
+    "Manufacturer": "Vishay"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/d8ca6016-9114-5f77-9ecb-c09ff94690f9"
+  },
+  "R102": {
+   "lib": "Device:R",
+   "value": "4.7",
+   "uuid": "9fcb6848-f865-5fa1-b03d-82bd7c7e0b44",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_1206_3216Metric",
+   "fields": {
+    "Description": "RC snubber, 1206 (68 mW at 26 V)"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/9fcb6848-f865-5fa1-b03d-82bd7c7e0b44"
+  },
+  "C107": {
+   "lib": "Device:C",
+   "value": "1n 100V",
+   "uuid": "06617ea0-79c1-5d65-a9b5-5d7e7fea032d",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "fields": {
+    "Description": "RC snubber, C0G 100 V"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/06617ea0-79c1-5d65-a9b5-5d7e7fea032d"
+  },
+  "L101": {
+   "lib": "pi5_buck:L_74435583300",
+   "value": "33uH",
+   "uuid": "c19ab977-d936-5b5a-a197-00330ed9e2c3",
+   "in_bom": true,
+   "footprint": "Inductor_SMD:L_Wuerth_HCI-2212",
+   "fields": {
+    "MPN": "74435583300",
+    "Manufacturer": "Wurth Elektronik"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/c19ab977-d936-5b5a-a197-00330ed9e2c3"
+  },
+  "C108": {
+   "lib": "pi5_buck:CP_16SVPE470M",
+   "value": "470u 16V",
+   "uuid": "5129fee2-b95e-59b2-834d-b35a8a6843d4",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+   "fields": {
+    "MPN": "16SVPE470M",
+    "Manufacturer": "Panasonic"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/5129fee2-b95e-59b2-834d-b35a8a6843d4"
+  },
+  "C109": {
+   "lib": "pi5_buck:CP_16SVPE470M",
+   "value": "470u 16V",
+   "uuid": "de514587-372f-5d18-afee-9928e4d5b312",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+   "fields": {
+    "MPN": "16SVPE470M",
+    "Manufacturer": "Panasonic"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/de514587-372f-5d18-afee-9928e4d5b312"
+  },
+  "C110": {
+   "lib": "Device:C",
+   "value": "22u 16V",
+   "uuid": "71af4b04-6105-59e2-a4f4-8700dc5494ce",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "fields": {
+    "Description": "X7R 1210, close to the output connector"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/71af4b04-6105-59e2-a4f4-8700dc5494ce"
+  },
+  "C111": {
+   "lib": "Device:C",
+   "value": "22u 16V",
+   "uuid": "4e39bb42-1d6f-5590-bc04-ac2f397ec9c2",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "fields": {
+    "Description": "X7R 1210, close to the output connector"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/4e39bb42-1d6f-5590-bc04-ac2f397ec9c2"
+  },
+  "D102": {
+   "lib": "pi5_buck:SMBJ5.0A",
+   "value": "SMBJ5.0A",
+   "uuid": "a900c7e4-b2c8-5e2f-ae09-ca69cd6ae160",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SMB",
+   "fields": {
+    "MPN": "SMBJ5.0A",
+    "Manufacturer": "Littelfuse"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/a900c7e4-b2c8-5e2f-ae09-ca69cd6ae160"
+  },
+  "R103": {
+   "lib": "pi5_buck:R_Shunt_WSK2512",
+   "value": "10m",
+   "uuid": "38cf7f23-a1f7-5f5d-8b40-0dda8560dcf9",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+   "fields": {
+    "MPN": "WSK2512R0100FEA",
+    "Manufacturer": "Vishay Dale"
+   },
+   "unit": 1,
+   "sheet": "power_stage",
+   "path": "/eab27584-93c3-4a34-bfb2-764c80bead50/38cf7f23-a1f7-5f5d-8b40-0dda8560dcf9"
+  },
+  "R601": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "94cd8094-6721-555a-81e1-b96ddf6f1cf1",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/94cd8094-6721-555a-81e1-b96ddf6f1cf1"
+  },
+  "C601": {
+   "lib": "Device:C",
+   "value": "150p C0G",
+   "uuid": "6b9cb38f-9878-5892-acfc-a6311df1cb23",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/6b9cb38f-9878-5892-acfc-a6311df1cb23"
+  },
+  "R602": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "2a097c17-e0db-58a0-8a25-e8a2c3540e4c",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/2a097c17-e0db-58a0-8a25-e8a2c3540e4c"
+  },
+  "U601": {
+   "lib": "pi5_buck:TLV9062",
+   "value": "TLV9062",
+   "uuid": "17476aeb-117c-5025-9f1d-3f071e058eea",
+   "in_bom": true,
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "MPN": "TLV9062IDR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/17476aeb-117c-5025-9f1d-3f071e058eea"
+  },
+  "R603": {
+   "lib": "Device:R",
+   "value": "220k",
+   "uuid": "d670d678-0c23-50f7-8df2-dee97acc67ad",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Gain R603/(R601+R602) = 20: 10 mOhm x 20 = 0.20 V/A"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/d670d678-0c23-50f7-8df2-dee97acc67ad"
+  },
+  "TP601": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "IAMP",
+   "uuid": "f17d179d-b110-55f4-b522-c55928a18bb5",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/f17d179d-b110-55f4-b522-c55928a18bb5"
+  },
+  "R605": {
+   "lib": "Device:R",
+   "value": "124k",
+   "uuid": "a1b97606-c2ba-5d25-b3e8-3a5d36a3c6f5",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/a1b97606-c2ba-5d25-b3e8-3a5d36a3c6f5"
+  },
+  "R606": {
+   "lib": "Device:R",
+   "value": "100k",
+   "uuid": "a77217ec-c01c-5bc0-bf74-14a8434fb95a",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/a77217ec-c01c-5bc0-bf74-14a8434fb95a"
+  },
+  "C602": {
+   "lib": "Device:C",
+   "value": "470p C0G",
+   "uuid": "4b234233-82c8-54b1-b8fb-a8864892fbe2",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/4b234233-82c8-54b1-b8fb-a8864892fbe2"
+  },
+  "D602": {
+   "lib": "pi5_buck:BAT54WS",
+   "value": "BAT54WS",
+   "uuid": "c295b80d-f93f-588f-8e95-b8e7c006244f",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SOD-323",
+   "fields": {
+    "MPN": "BAT54WS-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/c295b80d-f93f-588f-8e95-b8e7c006244f"
+  },
+  "U602": {
+   "lib": "pi5_buck:TLV3202",
+   "value": "TLV3202",
+   "uuid": "22e584c4-940a-5c6a-8237-75bf2586ecde",
+   "in_bom": true,
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "MPN": "TLV3202AIDR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/22e584c4-940a-5c6a-8237-75bf2586ecde"
+  },
+  "D601": {
+   "lib": "pi5_buck:1N4148W",
+   "value": "1N4148W",
+   "uuid": "86d12ee1-d560-5ec2-8846-ecf4db500cd9",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SOD-123",
+   "fields": {
+    "MPN": "1N4148W-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/86d12ee1-d560-5ec2-8846-ecf4db500cd9"
+  },
+  "R607": {
+   "lib": "Device:R",
+   "value": "22k",
+   "uuid": "0dc1cb0b-55f0-559e-8d96-bd7f313bf2fc",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "OVP latch: once tripped, holds the comparator input high"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/0dc1cb0b-55f0-559e-8d96-bd7f313bf2fc"
+  },
+  "R604": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "2b5815d0-bdf2-541b-b325-64cc626d4853",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/2b5815d0-bdf2-541b-b325-64cc626d4853"
+  },
+  "U603": {
+   "lib": "pi5_buck:TL431LI",
+   "value": "TL431LIB",
+   "uuid": "7c27dfd5-07d0-5b36-8904-e647b8a6a5ab",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "TL431LIBQDBZR",
+    "Manufacturer": "Texas Instruments"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/7c27dfd5-07d0-5b36-8904-e647b8a6a5ab"
+  },
+  "Q602": {
+   "lib": "pi5_buck:MMBT3904",
+   "value": "MMBT3904",
+   "uuid": "9471bd26-6082-5c58-bd03-d4a50b85226a",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "MMBT3904LT1G",
+    "Manufacturer": "onsemi"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/9471bd26-6082-5c58-bd03-d4a50b85226a"
+  },
+  "R608": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "b3a37a3b-eabe-5f26-8eb2-162fe77034bf",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/b3a37a3b-eabe-5f26-8eb2-162fe77034bf"
+  },
+  "R609": {
+   "lib": "Device:R",
+   "value": "27",
+   "uuid": "6b9c5008-3813-5a44-bd54-36d44f0e696e",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "SCR gate current limit"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/6b9c5008-3813-5a44-bd54-36d44f0e696e"
+  },
+  "R610": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "c5bbe5e0-9172-5436-9b13-6cb74c84b8b0",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Gate-cathode resistor: dV/dt immunity"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/c5bbe5e0-9172-5436-9b13-6cb74c84b8b0"
+  },
+  "Q603": {
+   "lib": "pi5_buck:TN2010H-6G",
+   "value": "TN2010H-6G",
+   "uuid": "28b07b40-1011-5bfb-9ad6-32b93d7b3149",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:TO-263-2",
+   "fields": {
+    "MPN": "TN2010H-6G-TR",
+    "Manufacturer": "STMicroelectronics"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/28b07b40-1011-5bfb-9ad6-32b93d7b3149"
+  },
+  "R613": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "1887ff75-e0db-5fe9-84e6-e583304a30ee",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/1887ff75-e0db-5fe9-84e6-e583304a30ee"
+  },
+  "R611": {
+   "lib": "Device:R",
+   "value": "5.62k",
+   "uuid": "c299ae58-4d21-5122-b814-e3930096de74",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "Threshold VREF x R612/(R611+R612) = 1.60 V (8.0 A)"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/c299ae58-4d21-5122-b814-e3930096de74"
+  },
+  "R612": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "5f830b78-b1a6-5d1c-a556-ed3826240497",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/5f830b78-b1a6-5d1c-a556-ed3826240497"
+  },
+  "D603": {
+   "lib": "pi5_buck:1N4148W",
+   "value": "1N4148W",
+   "uuid": "f426a2b3-0ccc-5b40-b435-7fca46100da1",
+   "in_bom": true,
+   "footprint": "Diode_SMD:D_SOD-123",
+   "fields": {
+    "MPN": "1N4148W-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/f426a2b3-0ccc-5b40-b435-7fca46100da1"
+  },
+  "R614": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "3a29eb49-9bc2-582d-b399-f3b470c9f386",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "OC latch"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/3a29eb49-9bc2-582d-b399-f3b470c9f386"
+  },
+  "Q601": {
+   "lib": "pi5_buck:2N7002",
+   "value": "2N7002",
+   "uuid": "68099cb3-0bff-57d0-aa8f-b84bd53e4181",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "2N7002LT1G",
+    "Manufacturer": "onsemi"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/68099cb3-0bff-57d0-aa8f-b84bd53e4181"
+  },
+  "Q604": {
+   "lib": "pi5_buck:2N7002",
+   "value": "2N7002",
+   "uuid": "60b51673-d2c6-5bf7-9252-9955509a544d",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "2N7002LT1G",
+    "Manufacturer": "onsemi"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/60b51673-d2c6-5bf7-9252-9955509a544d"
+  },
+  "D604": {
+   "lib": "pi5_buck:BAT54C",
+   "value": "BAT54C",
+   "uuid": "92b61f16-c836-5c94-9698-df618eef2924",
+   "in_bom": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "fields": {
+    "MPN": "BAT54C-7-F",
+    "Manufacturer": "Diodes Inc."
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/92b61f16-c836-5c94-9698-df618eef2924"
+  },
+  "R615": {
+   "lib": "Device:R",
+   "value": "1k",
+   "uuid": "6ecb4184-70d5-5a8e-abce-fcc974454447",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/6ecb4184-70d5-5a8e-abce-fcc974454447"
+  },
+  "D605": {
+   "lib": "pi5_buck:LED_R",
+   "value": "red",
+   "uuid": "b7e166c5-75d6-568a-acce-7ded4a00bfad",
+   "in_bom": true,
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "fields": {
+    "MPN": "APT1608EC",
+    "Manufacturer": "Kingbright"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/b7e166c5-75d6-568a-acce-7ded4a00bfad"
+  },
+  "C603": {
+   "lib": "Device:C",
+   "value": "100n",
+   "uuid": "867df061-b6a8-5d00-be39-eb713222bebc",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "Decoupling, next to pin 8"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/867df061-b6a8-5d00-be39-eb713222bebc"
+  },
+  "C604": {
+   "lib": "Device:C",
+   "value": "100n",
+   "uuid": "ed214a69-d234-5da5-9b24-918da561577a",
+   "in_bom": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "fields": {
+    "Description": "Decoupling, next to pin 8"
+   },
+   "unit": 1,
+   "sheet": "protection",
+   "path": "/7d2a9f43-ae56-4b8c-83f4-9a1d5e6b7c82/ed214a69-d234-5da5-9b24-918da561577a"
+  },
+  "J701": {
+   "lib": "pi5_buck:USB_C_12401610E4",
+   "value": "USB-C",
+   "uuid": "83a1c708-825e-5aac-8fdb-8cc0ab6e8172",
+   "in_bom": true,
+   "footprint": "Connector_USB:USB_C_Receptacle_Amphenol_12401610E4-2A",
+   "fields": {
+    "MPN": "12401610E4#2A",
+    "Manufacturer": "Amphenol ICC"
+   },
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/83a1c708-825e-5aac-8fdb-8cc0ab6e8172"
+  },
+  "R701": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "fd6fb0ca-0b87-59c3-a3f1-87cdf76c1042",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "CC1 Rp: 10k to 5 V = 3.0 A source advertisement"
+   },
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/fd6fb0ca-0b87-59c3-a3f1-87cdf76c1042"
+  },
+  "R702": {
+   "lib": "Device:R",
+   "value": "10k",
+   "uuid": "18ab814f-59f9-53fd-941f-f84e2530d668",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {
+    "Description": "CC2 Rp"
+   },
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/18ab814f-59f9-53fd-941f-f84e2530d668"
+  },
+  "R703": {
+   "lib": "Device:R",
+   "value": "2.2k",
+   "uuid": "dd12c9fb-7c1c-5941-884b-98f9a8fbe8a7",
+   "in_bom": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/dd12c9fb-7c1c-5941-884b-98f9a8fbe8a7"
+  },
+  "D701": {
+   "lib": "pi5_buck:LED_G",
+   "value": "green",
+   "uuid": "65b76898-551e-5827-8888-aaaf4c0dab64",
+   "in_bom": true,
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "fields": {
+    "MPN": "APT1608SGC",
+    "Manufacturer": "Kingbright"
+   },
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/65b76898-551e-5827-8888-aaaf4c0dab64"
+  },
+  "TP701": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "VOUT",
+   "uuid": "fb86e718-cf44-593c-874c-14e682a97060",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/fb86e718-cf44-593c-874c-14e682a97060"
+  },
+  "TP702": {
+   "lib": "pi5_buck:TestPoint",
+   "value": "GND",
+   "uuid": "e5df931c-975e-5307-8170-601a97a1100c",
+   "in_bom": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/e5df931c-975e-5307-8170-601a97a1100c"
+  },
+  "H1": {
+   "lib": "pi5_buck:MountingHole_Pad",
+   "value": "MountingHole",
+   "uuid": "8008c27b-0155-5633-bee0-7869728bca1f",
+   "in_bom": false,
+   "footprint": "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/8008c27b-0155-5633-bee0-7869728bca1f"
+  },
+  "H2": {
+   "lib": "pi5_buck:MountingHole_Pad",
+   "value": "MountingHole",
+   "uuid": "294a62d2-ce22-51ef-8d67-c6ef0dcd9ad3",
+   "in_bom": false,
+   "footprint": "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/294a62d2-ce22-51ef-8d67-c6ef0dcd9ad3"
+  },
+  "H3": {
+   "lib": "pi5_buck:MountingHole_Pad",
+   "value": "MountingHole",
+   "uuid": "b97e7083-f78d-5c82-b15b-03ae73ae8868",
+   "in_bom": false,
+   "footprint": "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/b97e7083-f78d-5c82-b15b-03ae73ae8868"
+  },
+  "H4": {
+   "lib": "pi5_buck:MountingHole_Pad",
+   "value": "MountingHole",
+   "uuid": "bf3be267-8593-5cf3-8b8b-992be6089fc0",
+   "in_bom": false,
+   "footprint": "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via",
+   "fields": {},
+   "unit": 1,
+   "sheet": "output",
+   "path": "/8e3bab54-bf67-4c9d-94a5-ab2e6f7c8d93/bf3be267-8593-5cf3-8b8b-992be6089fc0"
+  }
+ }
+}

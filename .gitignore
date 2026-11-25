@@ -9,6 +9,9 @@
 # Converted data (regenerate with simulation/scripts/raw2npz.py)
 *.npz
 
+# Design-as-code generators: kept locally, not published
+hardware/tools/
+
 # ngspice board-level runs (regenerate with simulation/ngspice/run.py)
 simulation/ngspice/out/
 

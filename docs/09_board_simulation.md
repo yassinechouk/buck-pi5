@@ -14,7 +14,7 @@ all testbenches on two cores.
 
 ## How the netlist is built
 
-`build_netlist.py` reads `hardware/tools/design.json` (written by the schematic generator)
+`build_netlist.py` reads [`design.json`](../simulation/ngspice/design.json), the list of every part and net of the KiCad schematic,
 and emits one SPICE element per schematic part, connected by the KiCad net names and the
 manufacturer pin numbers. Nothing is redrawn by hand: when a value changes in KiCad, the
 simulation follows. Only three things are added by the testbench: the battery
