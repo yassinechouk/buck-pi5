@@ -40,33 +40,34 @@ Item,Qty,References,Value,Footprint,Manufacturer,MPN,Notes
 39,1,R102,4.7,R_1206_3216Metric,,,"RC snubber, 1206 (68 mW at 26 V)"
 40,1,R103,10m,R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,Vishay Dale,WSK2512R0100FEA,
 41,1,R201,100k,R_0603_1608Metric,,,EN/PG pull-up (datasheet: >= 20k)
-42,1,R202,4.7,R_0603_1608Metric,,,"Gate resistor, tune on SW ringing"
+42,1,R202,22,R_0603_1608Metric,,,"Gate resistor: 22 Ohm keeps the SW overshoot and BOOT below 33 V (board simulation)"
 43,1,R301,1k,R_0603_1608Metric,,,TL431 bias: 2.5 mA (min 1 mA)
 44,1,R302,100k,R_0603_1608Metric,,,Soft-start (tau = 2.2 ms with C301)
 45,1,R303,107k 0.1%,R_0603_1608Metric,,,Setpoint: Vout = Vref x (1 + R303/R304) = 5.16 V
 46,1,R304,100k 0.1%,R_0603_1608Metric,,,
 47,1,R305,120k,R_0603_1608Metric,,,
-48,2,R306 R309,3.3k,R_0603_1608Metric,,,
+48,1,R306,3.3k,R_0603_1608Metric,,,
 49,1,R307,10k,R_0603_1608Metric,,,Isolates the op-amp output from the clamp and the protection pull-downs
 50,1,R308,1.5k,R_0603_1608Metric,,,
-51,1,R310,6.04k,R_0603_1608Metric,,,
-52,4,R311 R602 R612 R613,10k,R_0603_1608Metric,,,
-53,1,R312,4.12k,R_0603_1608Metric,,,
-54,1,R401,47k,R_0603_1608Metric,,,Gate pull-down to battery negative: turns Q401 on
-55,4,R601 R604 R608 R615,1k,R_0603_1608Metric,,,
-56,1,R603,220k,R_0603_1608Metric,,,Gain R603/(R601+R602) = 20: 10 mOhm x 20 = 0.20 V/A
-57,1,R605,124k,R_0603_1608Metric,,,
-58,1,R606,100k,R_0603_1608Metric,,,
-59,1,R607,22k,R_0603_1608Metric,,,"OVP latch: once tripped, holds the comparator input high"
-60,1,R609,27,R_0603_1608Metric,,,SCR gate current limit
-61,1,R610,1k,R_0603_1608Metric,,,Gate-cathode resistor: dV/dt immunity
-62,1,R611,6.65k,R_0603_1608Metric,,,Threshold VREF x R612/(R611+R612) = 1.50 V
-63,1,R614,10k,R_0603_1608Metric,,,OC latch
-64,1,R701,10k,R_0603_1608Metric,,,CC1 Rp: 10k to 5 V = 3.0 A source advertisement
-65,1,R702,10k,R_0603_1608Metric,,,CC2 Rp
-66,1,R703,2.2k,R_0603_1608Metric,,,
-67,1,U201,TPS28225D,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TPS28225DR,
-68,2,U301 U601,TLV9062,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV9062IDR,
-69,2,U302 U602,TLV3202,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV3202AIDR,
-70,2,U303 U603,TL431LIB,SOT-23,Texas Instruments,TL431LIBQDBZR,
-71,1,U501,TPS7B6950,SOT-223-3_TabPin2,Texas Instruments,TPS7B6950QDCYRQ1,
+51,1,R309,3.9k,R_0603_1608Metric,,,"Duty clamp divider with R308: VC <= 3.9 V, duty <= 96 %"
+52,1,R310,6.04k,R_0603_1608Metric,,,
+53,4,R311 R602 R612 R613,10k,R_0603_1608Metric,,,
+54,1,R312,4.12k,R_0603_1608Metric,,,
+55,1,R401,47k,R_0603_1608Metric,,,Gate pull-down to battery negative: turns Q401 on
+56,4,R601 R604 R608 R615,1k,R_0603_1608Metric,,,
+57,1,R603,220k,R_0603_1608Metric,,,Gain R603/(R601+R602) = 20: 10 mOhm x 20 = 0.20 V/A
+58,1,R605,124k,R_0603_1608Metric,,,
+59,1,R606,100k,R_0603_1608Metric,,,
+60,1,R607,22k,R_0603_1608Metric,,,"OVP latch: once tripped, holds the comparator input high"
+61,1,R609,27,R_0603_1608Metric,,,SCR gate current limit
+62,1,R610,1k,R_0603_1608Metric,,,Gate-cathode resistor: dV/dt immunity
+63,1,R611,5.62k,R_0603_1608Metric,,,Threshold VREF x R612/(R611+R612) = 1.60 V (8.0 A peak)
+64,1,R614,10k,R_0603_1608Metric,,,OC latch
+65,1,R701,10k,R_0603_1608Metric,,,CC1 Rp: 10k to 5 V = 3.0 A source advertisement
+66,1,R702,10k,R_0603_1608Metric,,,CC2 Rp
+67,1,R703,2.2k,R_0603_1608Metric,,,
+68,1,U201,TPS28225D,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TPS28225DR,
+69,2,U301 U601,TLV9062,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV9062IDR,
+70,2,U302 U602,TLV3202,SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,TLV3202AIDR,
+71,2,U303 U603,TL431LIB,SOT-23,Texas Instruments,TL431LIBQDBZR,
+72,1,U501,TPS7B6950,SOT-223-3_TabPin2,Texas Instruments,TPS7B6950QDCYRQ1,

@@ -24,7 +24,7 @@ Current ripple: ΔI = Vout · (1 − D) / (L · f)
 | 7 V | ≈ 0.4 A | 0.36 A |
 | 25 V | ≈ 1.24 A | 1.35 A |
 
-The worst case is at maximum Vin: peak current ≈ 5 + 1.35/2 ≈ 5.7 A (5.85 A simulated). The real inductor therefore needs a **saturation current ≥ 8 A**, to keep margin up to the 7.5 A current-limit threshold.
+The worst case is at maximum Vin: peak current ≈ 5 + 1.35/2 ≈ 5.7 A (5.85 A simulated). The real inductor therefore needs a **saturation current ≥ 8 A**, to keep margin up to the 7.5 A current-limit threshold (8.0 A on the board; the chosen inductor saturates at 15 A).
 
 ## Output capacitor C1 = 1000 µF (ESR 5 mΩ)
 

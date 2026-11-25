@@ -28,7 +28,7 @@ The schematic `simulation/ltspice/buck_main.asc` is organized into titled blocks
 | OVP | U2, R9/R10, C8, U3, R11/D2, U4 | 5.6 V overvoltage detection, latch, PWM shutdown |
 | Crowbar | Q1/Q2, R15, R16, D6 | Shorts the output if the overvoltage persists |
 | Current sensing | rs, R18/C11, U5, R19/R20 | Current image: 0.2 V/A |
-| Current limit | U6, R21/R22, R17/R23/D5, U7 | 7.5 A threshold, latch, PWM shutdown |
+| Current limit | U6, R21/R22, R17/R23/D5, U7 | 7.5 A threshold (8.0 A on the board), latch, PWM shutdown |
 | Fuse | S1, B2/R13/C9, B3/C10, B4 | I²t thermal model of the fuse |
 
 ## Protection philosophy

@@ -32,6 +32,10 @@ Common settings: `.tran 0 <duration> 0 50n uic`, `.options method=gear` (removes
 | M1 shorted: fuse opening | 0.31 ms after the fault | < 1 ms |
 | vref = 3 V: Vout max | 5.58 V, then OVP + crowbar | < 6 V |
 
+## Board-level simulation
+
+The testbenches above use the design model. The same cases, plus start-up at 7 / 12 / 26 V, light load, dropout and the switch-node edges, are run again on the netlist generated from the KiCad schematic, with models of the real parts (TPS28225, TLV9062, TLV3202, TL431LI, TPS7B6950, TN2010H, Q602): [09_board_simulation.md](09_board_simulation.md). That run changed three resistor values on the board (R202, R309, R611).
+
 ## Reverse polarity
 
 Checked on the main schematic by reversing V1: M2 stays off and no current flows into the converter.

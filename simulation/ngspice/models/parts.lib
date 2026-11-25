@@ -1,0 +1,163 @@
+* =====================================================================
+* Part models for the board-level ngspice simulation
+* (analog-buck-pi5, hardware/kicad netlist)
+*
+* No vendor SPICE model could be downloaded in the environment used to
+* write this file, so every model below is BUILT FROM DATASHEET VALUES.
+* Each block names the values it was fitted to. They are typical values
+* at 25 degC unless stated otherwise.
+* =====================================================================
+
+* ---------------------------------------------------------------------
+* Q101  Infineon BSC059N04LS6 (40 V, TDSON-8 FL)
+* Datasheet Rev 2.0: RDS(on) 6.8 mOhm typ / 8.4 max at VGS = 4.5 V,
+* 4.7 / 5.9 mOhm at 10 V, VGS(th) 1.3-2.3 V, Vplateau 3.2 V (50 A),
+* Ciss 640 pF, Coss 210 pF, Crss 12 pF (VDS = 20 V), RG 2.2 Ohm,
+* Qg(0-4.5 V) 4.6 nC, VSD 0.92 V at 50 A, trr 13 ns.
+* Fit: Vto 2.0 V, Kp 93 -> 6.8 mOhm at 4.5 V, plateau 3.0 V at 50 A.
+* ---------------------------------------------------------------------
+.model BSC059N04LS6 VDMOS(Vto=2.0 Kp=93 Rd=1.5m Rs=1.0m Rg=2.2 Rb=3m
++ Cgs=630p Cgdmax=350p Cgdmin=12p a=0.5 Cjo=900p Vj=0.7 m=0.5
++ Is=1e-11 N=1.0 tt=10n BV=40 mtriode=1)
+
+* ---------------------------------------------------------------------
+* D101  Vishay V10P45 (45 V 10 A TMBS Schottky, TO-277A)
+* Datasheet: VF 0.34 V typ at 5 A, 0.41 V at 10 A (25 degC).
+* Two-point fit with N = 1: Is = 72 uA, Rs = 10.4 mOhm.
+* Junction capacitance: not in the text extract; 2.5 nF at 0 V assumed
+* (typical for a 10 A trench Schottky die).
+* ---------------------------------------------------------------------
+.model V10P45 D(Is=72u N=1.0 Rs=10.4m Cjo=2.5n Vj=0.5 M=0.5 BV=45 IBV=1m)
+
+* ---------------------------------------------------------------------
+* Q401  Diodes DMP4015SK3 (-40 V PMOS, TO-252)
+* Datasheet (design notes, docs/07): 11 mOhm at -10 V, 15 mOhm at -4.5 V
+* ---------------------------------------------------------------------
+.model DMP4015SK3 VDMOS(pchan Vto=-1.8 Kp=60 Rd=3m Rs=3m Rb=5m
++ Cgs=2.5n Cgdmax=1n Cgdmin=150p Cjo=1n Is=1e-10 BV=40)
+
+* ---------------------------------------------------------------------
+* Small-signal parts (classic public models)
+* ---------------------------------------------------------------------
+.model MMBT3904 NPN(IS=6.734f XTI=3 EG=1.11 VAF=74.03 BF=416.4 NE=1.259
++ ISE=6.734f IKF=66.78m XTB=1.5 BR=.7371 NC=2 ISC=0 IKR=0 RC=1 CJC=3.638p
++ MJC=.3085 VJC=.75 FC=.5 CJE=4.493p MJE=.2593 VJE=.75 TR=239.5n TF=301.2p
++ ITF=.4 VTF=4 XTF=2 RB=10)
+.model 2N7002 VDMOS(Rg=3 Vto=1.6 Rd=0 Rs=.75 Rb=.14 Kp=.17 mtriode=1.25
++ Cgdmax=80p Cgdmin=12p Cgs=50p Cjo=50p Is=.04p BV=60)
+.model BAT54 D(Is=2e-7 N=1.04 Rs=1.6 Cjo=10p M=0.3 Vj=0.35 BV=30 IBV=2u)
+.model 1N4148 D(Is=2.52n Rs=.568 N=1.752 Cjo=4p M=.4 tt=20n BV=75 IBV=1u)
+* BZX84C12: 11.4-12.7 V at 5 mA
+.model BZX84C12 D(Is=1e-14 N=1 Rs=0.5 Cjo=40p BV=12.0 IBV=5m)
+* SMBJ5.0A: VBR 6.40 V min at 10 mA, VC 9.2 V at 65 A
+.model SMBJ5V0A D(Is=1e-12 N=1 Rs=40m Cjo=3n BV=6.7 IBV=10m)
+* SMBJ28A: VBR 31.1 V min at 1 mA, VC 45.4 V at 13.2 A
+.model SMBJ28A D(Is=1e-12 N=1 Rs=0.9 Cjo=600p BV=32 IBV=1m)
+.model LED_R D(Is=1e-19 N=2.0 Rs=5 Cjo=20p)
+.model LED_G D(Is=1e-22 N=2.2 Rs=5 Cjo=20p)
+
+* ---------------------------------------------------------------------
+* Q603  ST TN2010H-6G (20 A SCR, D2PAK) - two-transistor model
+* Datasheet: IGT 10 mA max, VGT 1.3 V max, IH 40 mA max,
+* VTM 1.6 V at 40 A, ITSM 180 A (10 ms), I2t 162 A2s, dI/dt 100 A/us.
+* Pins: A K G
+* ---------------------------------------------------------------------
+.subckt TN2010H A K G
+Q1 G nb A  PSCR
+Q2 nb G K2 NSCR
+Rk K2 K 10m
+Rgk G K 2k
+.model NSCR NPN(Is=1e-12 Bf=100 Br=1 Rb=10m Rc=2m Re=1m Ikf=60 Cje=200p Cjc=100p Tf=100n)
+.model PSCR PNP(Is=1e-12 Bf=4 Br=1 Rb=10m Rc=2m Re=1m Ikf=60 Cje=200p Cjc=100p Tf=200n)
+.ends
+
+* ---------------------------------------------------------------------
+* U301, U601  TI TLV9062 (dual RRIO op-amp) - one channel
+* Datasheet: GBW 10 MHz, SR 6.5 V/us, Aol ~ 100 dB, RRIO.
+* gm stage + one dominant pole, slew limit, rail-limited output,
+* anti-windup clamp on the internal node, 30 Ohm output.
+* Pins: inp inn vcc vee out
+* ---------------------------------------------------------------------
+.subckt TLV9062 inp inn vcc vee out
+Gm 0 n1 cur='max(-6.5m, min(6.5m, 62.8m*(v(inp)-v(inn))))'
+R1 n1 0 1.6Meg
+C1 n1 0 1n
+* keep the integrator node within 0.3 V of the rails (no long windup)
+Bhi hi 0 V='v(vcc)+0.3'
+Blo lo 0 V='v(vee)-0.3'
+Dh n1 hi DCL
+Dl lo n1 DCL
+.model DCL D(Is=1e-12 N=0.2)
+Bo no 0 V='max(v(vee)+0.01, min(v(vcc)-0.01, v(n1)))'
+Ro no out 30
+Rq vcc vee 9.3k
+.ends
+
+* ---------------------------------------------------------------------
+* U302, U602  TI TLV3202 (dual push-pull comparator) - one channel
+* Datasheet: propagation delay 40 ns, push-pull output.
+* Pins: inp inn vcc vee out
+* ---------------------------------------------------------------------
+.subckt TLV3202 inp inn vcc vee out
+Bd d0 0 V='0.5*(1+tanh((v(inp)-v(inn))*2000))'
+* propagation delay ~40 ns: two RC stages (10 ns each) and a re-squaring stage
+Ra d0 d1 1k
+Ca d1 0 10p
+Bs d1s 0 V='0.5*(1+tanh((v(d1)-0.5)*12))'
+Re d1s d2 1k
+Ce d2 0 8p
+Bo no 0 V='v(vee)+(v(vcc)-v(vee))*v(d2)'
+Ro no out 40
+Rq vcc vee 50k
+.ends
+
+* ---------------------------------------------------------------------
+* U303, U603  TI TL431LI (2.495 V shunt reference, B grade 0.5 %)
+* Transconductance model: Ika = 5 A/V x (VREF - 2.495) -> |Zka| = 0.2 Ohm
+* Pins: K REF A ; parameter vr = internal reference (fault injection)
+* ---------------------------------------------------------------------
+.subckt TL431LI K REF A vr=2.495
+Gk K A cur='5*max(0, v(REF,A)-{vr}) + 1e-6*v(K,A)'
+Dr A K DREV
+.model DREV D(Is=1e-12 N=1)
+Ck K A 100p
+.ends
+
+* ---------------------------------------------------------------------
+* U501  TI TPS7B6950 (5 V LDO, 150 mA)
+* Datasheet: dropout 450 mV at 100 mA, IQ 15 uA. Error amplifier as a
+* transconductance from IN to OUT (current is drawn from IN).
+* Pins: IN GND OUT
+* ---------------------------------------------------------------------
+.subckt TPS7B6950 IN GND OUT
+Gp IN OUT cur='min(0.25, max(0, 10*(5.0-v(OUT,GND)))) * min(1, max(0, (v(IN,OUT)-0.02)/0.2))'
+Rq IN GND 330k
+.ends
+
+* ---------------------------------------------------------------------
+* U201  TI TPS28225 (synchronous buck driver, UGATE used only)
+* Datasheet: UVLO 3.5 V rising / 3.0 V falling, EN/PG 1.7-2.1 V rising,
+* UGATE source 1.0 Ohm / sink 1.0 Ohm typ, propagation 14 ns,
+* bootstrap diode 1.0 V max at 100 mA, IDD 0.5 mA max.
+* Simplifications: PWM input as a single 2.4 V threshold (the 3-state
+* window is not modelled: the PWM comparator edges are a few ns);
+* the high-side bias draw (not specified) is set to 50 uA at 5 V.
+* Pins: UGATE BOOT PWM GND LGATE VDD EN PHASE
+* ---------------------------------------------------------------------
+.subckt TPS28225 UGATE BOOT PWM GND LGATE VDD EN PHASE
+Bon on0 0 V='0.5*(1+tanh((v(PWM,GND)-2.4)*20)) * 0.5*(1+tanh((v(VDD,GND)-3.25)*20)) * 0.5*(1+tanh((v(EN,GND)-1.4)*20))'
+* ~14 ns propagation delay
+Rt on0 on1 1k
+Ct on1 0 8p
+Bup ctlu 0 V='v(on1)'
+Bdn ctld 0 V='1-v(on1)'
+Su BOOT UGATE ctlu 0 SWDRV
+Sd UGATE PHASE ctld 0 SWDRV
+.model SWDRV SW(Ron=1.0 Roff=1G Vt=0.5 Vh=0)
+Dboot VDD BOOT DBOOT
+.model DBOOT D(Is=1e-10 N=1 Rs=2 Cjo=20p tt=5n)
+Rhs BOOT PHASE 100k
+Rdd VDD GND 10k
+Ren EN GND 1Meg
+Rlg LGATE GND 1Meg
+.ends

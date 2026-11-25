@@ -51,3 +51,5 @@ The **D4** TVS on the output stays in place as a complement for very fast spikes
 - **U7 (2N7002)** pulls `vc` to 0.
 
 **Choosing the threshold**: at 1.40 V (7 A), the 0.5 → 5 A step at Vin = 7 V reached 1.397 V, leaving only 3 mV of margin. Raising the threshold to 1.50 V gives 100 mV of margin, and an output short is still cut off with only an 8.8 A peak.
+
+**On the board: 1.60 V (8.0 A).** The board-level simulation ([09_board_simulation.md](09_board_simulation.md)) adds what this model leaves out, mainly the duty clamp that the bootstrap driver needs. With it, the same 7 V step reached 1.50 V and tripped the limit. The hardware therefore uses R611 = 5.62 kΩ (threshold 1.60 V, 8.0 A) and a higher duty clamp; the step then peaks at 1.50 V, 100 mV below the threshold.

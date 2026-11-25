@@ -1,0 +1,142 @@
+* analog-buck-pi5 board netlist, generated from hardware/tools/design.json
+* by simulation/ngspice/build_netlist.py - do not edit by hand
+
+* Ceramic and polymer capacitor values used:
+*   C101 100u 35V: 100u, 27m, 3n (hybrid polymer, 27 mOhm)
+*   C102 100u 35V: 100u, 27m, 3n (hybrid polymer, 27 mOhm)
+*   C103 4.7u 50V: 2.2u, 5m, 0.6n (1210 X7R at ~20 V bias)
+*   C104 4.7u 50V: 2.2u, 5m, 0.6n (1210 X7R at ~20 V bias)
+*   C105 4.7u 50V: 2.2u, 5m, 0.6n (1210 X7R at ~20 V bias)
+*   C108 470u 16V: 470u, 10m, 2n (polymer, 10 mOhm)
+*   C109 470u 16V: 470u, 10m, 2n (polymer, 10 mOhm)
+*   C110 22u 16V: 12u, 3m, 0.6n (1210 X7R at 5 V bias)
+*   C111 22u 16V: 12u, 3m, 0.6n (1210 X7R at 5 V bias)
+*   C501 1u 50V: 0.6u, 10m, 0.6n (X7R at ~20 V bias)
+*   C503 10u 16V: 6u, 5m, 0.6n (X7R at 5 V bias)
+
+Cc101 vin c101_x 100u
+Rc101_esr c101_x c101_y 27m
+Lc101_esl c101_y vin_rtn 3n
+Cc102 vin c102_x 100u
+Rc102_esr c102_x c102_y 27m
+Lc102_esl c102_y vin_rtn 3n
+Cc103 vin c103_x 2.2u
+Rc103_esr c103_x c103_y 5m
+Lc103_esl c103_y vin_rtn 0.6n
+Cc104 vin c104_x 2.2u
+Rc104_esr c104_x c104_y 5m
+Lc104_esl c104_y vin_rtn 0.6n
+Cc105 vin c105_x 2.2u
+Rc105_esr c105_x c105_y 5m
+Lc105_esl c105_y vin_rtn 0.6n
+Cc106 vin vin_rtn 100n
+Cc107 n_c107_1 0 1n
+Cc108 vout c108_x 470u
+Rc108_esr c108_x c108_y 10m
+Lc108_esl c108_y 0 2n
+Cc109 vout c109_x 470u
+Rc109_esr c109_x c109_y 10m
+Lc109_esl c109_y 0 2n
+Cc110 vout c110_x 12u
+Rc110_esr c110_x c110_y 3m
+Lc110_esl c110_y 0 0.6n
+Cc111 vout c111_x 12u
+Rc111_esr c111_x c111_y 3m
+Lc111_esl c111_y 0 0.6n
+Cc201 n_c201_1 sw 220n
+Cc202 p5v 0 1u
+Cc301 ss 0 22n
+Cc302 n_c302_1 n_c302_2 1.8n
+Cc303 n_c303_1 n_c302_2 22p
+Cc304 n_c304_1 n_c303_1 1n
+Cc305 n_c305_1 tri 1n
+Cc306 p5v 0 100n
+Cc307 p5v 0 100n
+Cc501 vin c501_x 0.6u
+Rc501_esr c501_x c501_y 10m
+Lc501_esl c501_y 0 0.6n
+Cc502 vin 0 100n
+Cc503 p5v c503_x 6u
+Rc503_esr c503_x c503_y 5m
+Lc503_esl c503_y 0 0.6n
+Cc504 p5v 0 100n
+Cc601 n_c601_1 isense_ref 150p
+Cc602 n_c602_1 0 470p
+Cc603 p5v 0 100n
+Cc604 p5v 0 100n
+Dd101 0 sw V10P45
+Dd102 0 vout SMBJ5V0A
+Dd301 vc n_d301_1 BAT54
+Dd401 n_d401_1 vin BZX84C12
+Dd402 vin_rtn vin SMBJ28A
+Dd601 ovp n_d601_1 1N4148
+Dd602 n_c602_1 p5v BAT54
+Dd603 oc n_d603_1 1N4148
+Dd604a ovp n_d604_3 BAT54
+Dd604b oc n_d604_3 BAT54
+Dd605 n_d605_2 0 LED_R
+Dd701 n_d701_2 0 LED_G
+* F401: fuse between n_f401_1 and n_f401_2 (see testbench)
+* J401: battery + = n_f401_1, battery - = vin_rtn (see testbench)
+Ll101 sw l101_x 33u
+Rl101_dcr l101_x vout 13.2m
+Mq101 vin gate sw BSC059N04LS6
+Mq401 n_f401_2 n_d401_1 vin DMP4015SK3
+Mq601 vc ovp 0 2N7002
+Qq602 vout n_q602_1 n_q602_2 MMBT3904
+Vq603_a vout q603_a 0
+Xq603 q603_a 0 n_q603_3 TN2010H
+Mq604 vc oc 0 2N7002
+Rr101 gate sw 10k
+Rr102 sw n_c107_1 4.7
+Rr103 vin_rtn 0 10m
+Rr103_k1 vin_rtn isense 0.1m
+Rr103_k2 0 isense_ref 0.1m
+Rr201 p5v n_r201_2 100k
+Rr202 n_r202_1 gate 22
+Rr301 p5v vref 1k
+Rr302 vref ss 100k
+Rr303 vout n_c303_1 107k
+Rr304 n_c303_1 0 100k
+Rr305 n_c303_1 n_c302_1 120k
+Rr306 vout n_c304_1 3.3k
+Rr307 n_c302_2 vc 10k
+Rr308 n_d301_1 p5v 1.5k
+Rr309 n_d301_1 0 3.9k
+Rr310 tri n_r310_2 6.04k
+Rr311 n_r310_2 n_r311_2 10k
+Rr312 n_r311_2 n_c305_1 4.12k
+Rr401 n_d401_1 vin_rtn 47k
+Rr601 isense n_c601_1 1k
+Rr602 n_c601_1 n_r602_2 10k
+Rr603 n_r602_2 iamp 220k
+Rr604 p5v vref2 1k
+Rr605 vout n_c602_1 124k
+Rr606 n_c602_1 0 100k
+Rr607 n_c602_1 n_d601_1 22k
+Rr608 ovp n_q602_1 1k
+Rr609 n_q602_2 n_q603_3 27
+Rr610 n_q603_3 0 1k
+Rr611 vref n_r611_2 5.62k
+Rr612 n_r611_2 0 10k
+Rr613 iamp n_r613_2 10k
+Rr614 n_r613_2 n_d603_1 10k
+Rr615 n_d604_3 n_d605_2 1k
+Rr701 vout n_j701_a5 10k
+Rr702 vout n_j701_b5 10k
+Rr703 vout n_d701_2 2.2k
+Xu201 n_r202_1 n_c201_1 pwm 0 n_u201_5 p5v n_r201_2 sw TPS28225
+Xu301a ss n_c303_1 p5v 0 n_c302_2 TLV9062
+Xu301b vref n_c305_1 p5v 0 tri TLV9062
+Xu302a n_r310_2 vref p5v 0 n_r311_2 TLV3202
+Xu302b vc tri p5v 0 pwm TLV3202
+Xu303 vref vref 0 TL431LI vr={vref_u303}
+Xu501 vin 0 p5v TPS7B6950
+Xu601a isense_ref n_r602_2 p5v 0 iamp TLV9062
+Xu601b 0 n_u601_6 p5v 0 n_u601_6 TLV9062
+Xu602a n_c602_1 vref2 p5v 0 ovp TLV3202
+Xu602b n_r613_2 n_r611_2 p5v 0 oc TLV3202
+Xu603 vref2 vref2 0 TL431LI vr={vref_u603}
+* Pi 5 as a USB-C sink: Rd = 5.1 kOhm on each CC line
+Rd_cc1 n_j701_a5 0 5.1k
+Rd_cc2 n_j701_b5 0 5.1k

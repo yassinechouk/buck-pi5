@@ -2290,7 +2290,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "3.9k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "6b4c28f1-51ff-4756-87d9-2bd5f060d3d9")
@@ -6979,7 +6979,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "22"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f5c438b9-a0c0-4557-951e-3fe68820cd51")
@@ -7001,7 +7001,7 @@
 				)
 			)
 		)
-		(property "Description" "Gate resistor, tune on SW ringing"
+		(property "Description" "Gate resistor: 22 Ohm keeps the SW overshoot and BOOT below 33 V (board simulation)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23344,7 +23344,7 @@
 				)
 			)
 		)
-		(property "Value" "6.65k"
+		(property "Value" "5.62k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "d4f20444-34d3-4822-b8a3-1af0742d62bf")
@@ -23366,7 +23366,7 @@
 				)
 			)
 		)
-		(property "Description" "Threshold VREF x R612/(R611+R612) = 1.50 V"
+		(property "Description" "Threshold VREF x R612/(R611+R612) = 1.60 V (8.0 A)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
