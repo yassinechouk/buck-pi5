@@ -200,7 +200,7 @@ Details and next steps: [`docs/06_limitations.md`](docs/06_limitations.md).
 - [x] Fabrication files (Gerbers, drill, pick-and-place, BOM)
 - [x] KiCad 10 check: update from schematic (0 parity issues), DRC (0 errors), 3D view, Gerbers re-plotted from KiCad 10
 - [x] Footprints checked against the datasheets (pin order of every 3+ pin part, TO-277A land pattern); TDSON-8 FL and D²PAK pad sizes still to compare by eye
-- [x] Board-level simulation of the KiCad netlist (real driver, duty clamp, oscillator, crowbar drive); R202, R309, R611 updated
+- [x] Board-level simulation of the KiCad netlist (real driver, duty clamp, oscillator, crowbar drive)
 
 ## License
 
