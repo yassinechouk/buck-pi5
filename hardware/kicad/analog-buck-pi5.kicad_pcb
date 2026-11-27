@@ -11,7 +11,7 @@
 		(title "Analog 5 V / 5 A buck for Raspberry Pi 5")
 		(date "2026-11-25")
 		(rev "0.2")
-		(company "github.com/yassinechouk/analog-buck-pi5")
+		(company "github.com/yassinechouk/buck-pi5")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -23732,7 +23732,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "github.com/yassinechouk/analog-buck-pi5        rev 0.2   2026"
+	(gr_text "github.com/yassinechouk/buck-pi5        rev 0.2   2026"
 		(at 150 131.6 0)
 		(layer "B.SilkS")
 		(uuid "f12f982d-e412-45dd-be97-6377690bb113")

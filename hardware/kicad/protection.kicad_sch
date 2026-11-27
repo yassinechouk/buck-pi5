@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "c9f4ebab-3b5d-4eac-9a7f-8d4bac3e5f92") (paper "A3") (title_block (title "Protection: current sense, OVP, crowbar, latched current limit") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "c9f4ebab-3b5d-4eac-9a7f-8d4bac3e5f92") (paper "A3") (title_block (title "Protection: current sense, OVP, crowbar, latched current limit") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols
 (symbol "Device:R"
 			(pin_numbers

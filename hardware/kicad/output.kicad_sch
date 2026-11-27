@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "dab5fcbc-4c6e-4fbd-ab80-9e5cbd4f6aa3") (paper "A4") (title_block (title "Output: USB-C to the Raspberry Pi 5") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "dab5fcbc-4c6e-4fbd-ab80-9e5cbd4f6aa3") (paper "A4") (title_block (title "Output: USB-C to the Raspberry Pi 5") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols
 (symbol "Device:R"
 			(pin_numbers

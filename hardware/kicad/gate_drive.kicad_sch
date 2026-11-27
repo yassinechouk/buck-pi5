@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "517de8c6-f4e5-4d28-b2b1-22f820712e92") (paper "A4") (title_block (title "Gate driver") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "517de8c6-f4e5-4d28-b2b1-22f820712e92") (paper "A4") (title_block (title "Gate driver") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols
 (symbol "Device:R"
 			(pin_numbers

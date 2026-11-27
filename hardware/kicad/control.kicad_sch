@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "8a0f7c3d-1e52-4b9a-b6d4-5c2e9f13a7b0") (paper "A4") (title_block (title "Control: reference, error amplifier, oscillator, PWM") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "8a0f7c3d-1e52-4b9a-b6d4-5c2e9f13a7b0") (paper "A4") (title_block (title "Control: reference, error amplifier, oscillator, PWM") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols
 (symbol "Device:R"
 			(pin_numbers

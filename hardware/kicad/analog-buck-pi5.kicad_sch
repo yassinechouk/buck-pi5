@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "0e460384-3a92-48be-8fd9-fa1fa6b98f9e") (paper "A4") (title_block (title "Analog 5 V / 5 A buck for Raspberry Pi 5") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "0e460384-3a92-48be-8fd9-fa1fa6b98f9e") (paper "A4") (title_block (title "Analog 5 V / 5 A buck for Raspberry Pi 5") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols)
 (wire (pts (xy 63.5 53.34) (xy 68.58 53.34)) (stroke (width 0) (type default)) (uuid "dc6fad6b-e8c6-411f-a160-6f1b53e603d9"))
 (label "VIN" (at 68.58 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3a3c27ef-a0da-48fd-90f7-267ab1a94dfa"))

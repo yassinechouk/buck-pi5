@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "b8e3dafa-2a4c-4d9b-8f6e-7c3a9b2d4e81") (paper "A4") (title_block (title "Bias supply: Vin -> +5 V") (company "github.com/yassinechouk/analog-buck-pi5") (rev "0.2") (date "2026-11-24"))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "b8e3dafa-2a4c-4d9b-8f6e-7c3a9b2d4e81") (paper "A4") (title_block (title "Bias supply: Vin -> +5 V") (company "github.com/yassinechouk/buck-pi5") (rev "0.2") (date "2026-11-24"))
 (lib_symbols
 (symbol "Device:R"
 			(pin_numbers
