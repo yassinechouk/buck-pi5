@@ -103,7 +103,7 @@ The same cases run again on the netlist generated from the eight KiCad sheets, w
 | Output short / Q101 short / reference at 3 V | latched in 13 µs / VOUT ≤ 6.10 V, fuse open in 0.78 ms / OVP at 5.57 V |
 | Switch node, 26 V, 3 nH hot loop | SW 26.6 V, BOOT 31.5 V (33 V rating) |
 
-It found two problems the design model could not show, and three resistor values changed on the board: the duty clamp tripped the current limit on a load step at 7 V (R309, R611), and the turn-on edge rang the BOOT pin up to 46 V (R202). Details: [`docs/09_board_simulation.md`](docs/09_board_simulation.md).
+It showed two effects the design model could not: the duty clamp the bootstrap driver needs interacts with the current limit on a load step at 7 V, and the turn-on edge rings the BOOT pin. The board values are chosen to keep both under control. Details: [`docs/09_board_simulation.md`](docs/09_board_simulation.md).
 
 ![Board-level load steps](images/hw_load_step.png)
 
