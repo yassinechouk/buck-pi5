@@ -36,5 +36,5 @@ This project is validated **in simulation only**. Here is what separates the LTs
 ## Next steps
 
 1. ~~Open the board in KiCad 10, DRC, 3D view, regenerate the fabrication files~~ (done, [08_pcb_design.md](08_pcb_design.md)).
-2. ~~Re-simulate with the hardware changes~~ (done on the board netlist, [09_board_simulation.md](09_board_simulation.md)). It changed R202, R309 and R611, and leaves two points to watch: BOOT stays only ≈ 1.5 V under its 33 V rating at 26 V input, and the crowbar dI/dt is above the SCR rating.
+2. ~~Re-simulate with the hardware changes~~ (done on the board netlist, [09_board_simulation.md](09_board_simulation.md)). It leaves two points to watch: BOOT stays only ≈ 1.5 V under its 33 V rating at 26 V input, and the crowbar dI/dt is above the SCR rating.
 3. Build a prototype and measure regulation, ripple, load steps, efficiency, temperatures and each protection (with a current-limited supply first, then a battery).

@@ -34,7 +34,7 @@ Common settings: `.tran 0 <duration> 0 50n uic`, `.options method=gear` (removes
 
 ## Board-level simulation
 
-The testbenches above use the design model. The same cases, plus start-up at 7 / 12 / 26 V, light load, dropout and the switch-node edges, are run again on the netlist generated from the KiCad schematic, with models of the real parts (TPS28225, TLV9062, TLV3202, TL431LI, TPS7B6950, TN2010H, Q602): [09_board_simulation.md](09_board_simulation.md). That run changed three resistor values on the board (R202, R309, R611).
+The testbenches above use the design model. The same cases, plus start-up at 7 / 12 / 26 V, light load, dropout and the switch-node edges, are run again on the netlist generated from the KiCad schematic, with models of the real parts (TPS28225, TLV9062, TLV3202, TL431LI, TPS7B6950, TN2010H, Q602): [09_board_simulation.md](09_board_simulation.md).
 
 ## Reverse polarity
 
