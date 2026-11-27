@@ -21,8 +21,9 @@ The design is **validated in simulation**: LTspice testbenches for the design mo
 | Switching frequency | 100 kHz |
 | Topology | Asynchronous buck: high-side NMOS + Schottky diode |
 | Control | Analog PWM: triangle + type III error amplifier + comparator |
-| Output ripple | 10.7 mV peak-to-peak (25 V, 0.5 A) |
-| 0.5 → 5 A load step | dips to 4.94 V, 5.41 V peak on release (worst case, Vin = 7 V) |
+| Output ripple | 7–12 mV peak-to-peak at 5 A (board simulation) |
+| Efficiency at 5 A | 94.7 % (7 V), 93.4 % (12 V), 91.6 % (26 V), board simulation |
+| 0.5 → 5 A load step | dips to 4.875 V, 5.41 V peak on release (worst case, Vin = 7 V, board simulation) |
 | Soft-start | ≈ 10 ms (R4/C4, τ = 2.2 ms) |
 | Protections | Fuse (I²t model), reverse polarity, latched OVP, SCR crowbar, latched current limit |
 | Board | 100 × 60 mm, 4 layers, XT60 in / USB-C out, Raspberry Pi 5 hole pattern |
@@ -52,7 +53,9 @@ flowchart LR
 
 A block-by-block description is in [`docs/`](docs/).
 
-## Simulation results
+## Simulation results (LTspice design model)
+
+These figures come from the design model (ideal driver, references and triangle). The board-level results are [further down](#board-level-simulation-kicad-netlist-ngspice).
 
 ### Nominal operation
 ![Nominal operation](images/tb_normal.png)
@@ -170,15 +173,23 @@ The validated circuit is captured in KiCad 10 with real, orderable parts (93 par
    python simulation/scripts/raw2npz.py simulation/ltspice/*.raw
    python simulation/scripts/plots.py
    ```
+3. Board-level simulation (**ngspice 42+**, Python 3 + numpy + matplotlib), about 15 minutes on two cores:
+   ```bash
+   python simulation/ngspice/run.py       # all testbenches
+   python simulation/ngspice/analyze.py   # measurements -> results.json
+   python simulation/ngspice/plots.py     # figures -> images/hw_*.png
+   ```
 
 The models come from the standard LTspice library (`UniversalOpAmp2`, Toshiba `TBAT54`, `T2N7002AK`), plus `.model` statements defined in the schematic.
 
 ## Known limitations
 
-The circuit is validated **in simulation only**. The main idealizations:
-- ideal gate drive (behavioral source B1): the hardware uses a TPS28225 bootstrap driver, not simulated yet;
-- ideal `vcc`, `vref` and triangle sources;
-- no UVLO (a deliberate choice: the priority is protecting the Pi 5, not the battery).
+The circuit is validated **in simulation only**; the board has not been built.
+- The LTspice design model uses an ideal gate driver, references and triangle. The board-level simulation replaces them with models of the real parts, but those models are fitted to datasheet values (no vendor models), at 25 °C, and L101 does not saturate.
+- At 26 V input the TPS28225 BOOT pin stays only ≈ 1.5 V below its 33 V rating: the first thing to measure on the prototype.
+- When the crowbar fires, the SCR current rises faster (≈ 1 000 A/µs in simulation) than its 100 A/µs rating.
+- The TDSON-8 FL and D²PAK pad sizes still have to be compared with the datasheet drawings by eye.
+- No UVLO (a deliberate choice: the priority is protecting the Pi 5, not the battery).
 
 Details and next steps: [`docs/06_limitations.md`](docs/06_limitations.md).
 
